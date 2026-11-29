@@ -1,0 +1,45 @@
+{
+ "slug": "ep38_asthma",
+ "num": 38,
+ "layout": "ot",
+ "patient": "uncle",
+ "topic": "Saans ki bimari (asthma) aur operation",
+ "category": "patient",
+ "intro": ["ASTHMA HAI?", "OPERATION?", "Saans aur surgery ka sach"],
+ "q_vo": [["डॉक्टर मैडम...", 0.22], ["मुझे अस्थमा है,", 0.06], ["ऑपरेशन हो सकता है?", 0.1]],
+ "a_vo": [["हाँ अंकल,", 0.1], ["हो सकता है!", 0.06], ["बस पहले से तैयारी।", 0.1]],
+ "f_vo": [
+  ["सच क्या है?", 0.3],
+  ["अस्थमा के बारे में,", 0.06],
+  ["एनेस्थीसिया डॉक्टर को बताइए।", 0.2],
+  ["अपने इन्हेलर,", 0.06],
+  ["हॉस्पिटल साथ लाइए।", 0.2],
+  ["सुबह की दवा,", 0.06],
+  ["डॉक्टर की बताई टाइमिंग से।", 0.2],
+  ["सिगरेट कुछ हफ़्ते पहले छोड़िए,", 0.06],
+  ["साँस की दिक्कत कम होगी।", 0.1]
+ ],
+ "bullet_starts": [1, 3, 5, 7],
+ "switch_bullet": 2,
+ "q_bubble": ["Mujhe asthma hai,", "operation ho", "sakta hai?"],
+ "a_bubble": ["Haan Uncle, ho", "sakta hai! Bas", "pehle se taiyaari."],
+ "bullets": [
+  "Asthma hai? Doctor ko bataiye",
+  "Inhaler hospital saath laaiye",
+  "Dawa: doctor ki batayi timing",
+  "Smoking hafton pehle chhodiye"
+ ],
+ "cap": {
+  "q": "Uncle: \"Doctor Madam, mujhe asthma hai, operation ho sakta hai?\"",
+  "a": "Dr Saathi: \"Haan Uncle, ho sakta hai! Bas pehle se taiyaari.\"",
+  "f": "Asthma ke baare mein anaesthesia doctor ko bataiye. Apne inhaler hospital saath laaiye.",
+  "f2": "Subah ki dawa doctor ki batayi timing se. Cigarette kuch hafte pehle chhodiye, saans ki dikkat kam hogi."
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Asthma hai toh operation ho sakta hai? 🫁 | Dr Saathi ke OT Kisse #38 #shorts",
+  "description": "Uncle ne poocha: \"Mujhe asthma hai, operation ho sakta hai?\" 🫁\nDr Saathi ne kaha: Haan Uncle, ho sakta hai! Bas pehle se taiyaari. 💚\n\nSach kya hai?\n✅ Asthma ke baare mein anaesthesia doctor ko pehle hi bataiye\n✅ Apne saare inhaler aur dawaiyan hospital saath laaiye\n✅ Operation ki subah dawa doctor ki batayi timing se hi lijiye\n✅ Smoking karte hain toh kuch hafte pehle chhodiye — saans ki dikkat ka risk kam hota hai\nAsthma control mein na lage ya saans phoole toh turant doctor ko dikhaiye\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #SurgeryTips #HealthHindi #Shorts",
+  "tags": ["asthma aur operation", "asthma surgery hindi", "asthma anaesthesia", "saans ki bimari operation", "inhaler before surgery", "asthma patient surgery", "operation se pehle asthma", "smoking before surgery", "anaesthesia safe asthma", "surgery myths hindi", "anaesthesia hindi", "surgery hindi", "OT kisse", "doctor cartoon", "surgerysaathi", "health hindi", "patient education", "shorts"]
+ }
+}
