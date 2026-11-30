@@ -122,7 +122,10 @@ def edge_clip(text, voice, rate, pitch, sr=24000):
     import asyncio, ssl, tempfile
     import edge_tts, edge_tts.communicate as C
     ca = os.path.expanduser("~/.ccr/ca-bundle.crt")
-    if os.path.exists(ca): C._SSL_CTX = ssl.create_default_context(cafile=ca)
+    if os.path.exists(ca):
+        _ctx = ssl.create_default_context(cafile=ca)
+        C._SSL_CTX = _ctx
+        if hasattr(C, "SSL_CTX"): C.SSL_CTX = _ctx  # edge-tts >= 7.x
     tmp = tempfile.mktemp(suffix=".mp3")
     for a in range(3):
         try:

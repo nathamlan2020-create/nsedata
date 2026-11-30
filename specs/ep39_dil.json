@@ -1,0 +1,45 @@
+{
+ "slug": "ep39_dil",
+ "num": 39,
+ "layout": "ot",
+ "patient": "dadi",
+ "topic": "Dil ki bimari aur operation se pehle",
+ "category": "patient",
+ "intro": ["DIL KI BIMARI?", "OPERATION?", "Heart patient aur surgery ka sach"],
+ "q_vo": [["डॉक्टर मैडम...", 0.22], ["मुझे दिल की बीमारी है,", 0.06], ["ऑपरेशन हो सकता है?", 0.1]],
+ "a_vo": [["हाँ दादी,", 0.1], ["हो सकता है!", 0.06], ["बस पूरी जानकारी दीजिए।", 0.1]],
+ "f_vo": [
+  ["सच क्या है?", 0.3],
+  ["स्टेंट या पेसमेकर है,", 0.06],
+  ["तो डॉक्टर को ज़रूर बताइए।", 0.2],
+  ["दिल की पुरानी रिपोर्ट,", 0.06],
+  ["साथ लेकर आइए।", 0.2],
+  ["खून पतला करने की दवा,", 0.06],
+  ["खुद से बंद मत कीजिए।", 0.2],
+  ["सीने में दर्द या साँस फूले,", 0.06],
+  ["तो तुरंत डॉक्टर को बताइए।", 0.1]
+ ],
+ "bullet_starts": [1, 3, 5, 7],
+ "switch_bullet": 2,
+ "q_bubble": ["Mujhe dil ki", "bimari hai, operation", "ho sakta hai?"],
+ "a_bubble": ["Haan Dadi, ho", "sakta hai! Bas poori", "jaankari dijiye."],
+ "bullets": [
+  "Stent/pacemaker? Doctor ko bataiye",
+  "Dil ki purani report saath laaiye",
+  "Blood thinner khud band na karein",
+  "Seene mein dard? Turant bataiye"
+ ],
+ "cap": {
+  "q": "Dadi: \"Doctor Madam, mujhe dil ki bimari hai, operation ho sakta hai?\"",
+  "a": "Dr Saathi: \"Haan Dadi, ho sakta hai! Bas poori jaankari dijiye.\"",
+  "f": "Stent ya pacemaker hai, toh doctor ko zaroor bataiye. Dil ki purani report saath lekar aaiye.",
+  "f2": "Khoon patla karne ki dawa khud se band mat kijiye. Seene mein dard ya saans phoole, toh turant doctor ko bataiye."
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Dil ki bimari hai toh operation ho sakta hai? ❤️ | Dr Saathi ke OT Kisse #39 #shorts",
+  "description": "Dadi ne poocha: \"Mujhe dil ki bimari hai, operation ho sakta hai?\" ❤️\nDr Saathi ne kaha: Haan Dadi, ho sakta hai! Bas poori jaankari dijiye. 💚\n\nSach kya hai?\n✅ Stent, pacemaker ya dil ki koi bhi bimari ho toh anaesthesia doctor ko pehle hi bataiye\n✅ Dil ki purani reports aur saari dawaiyon ki list hospital saath laaiye\n✅ Khoon patla karne ki dawa khud se band mat kijiye — doctor se poochhiye\n✅ Seene mein dard ya saans phoole toh turant doctor ko bataiye\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #SurgeryTips #HealthHindi #Shorts",
+  "tags": ["dil ki bimari aur operation", "heart patient surgery hindi", "heart disease anaesthesia", "stent ke baad operation", "pacemaker aur surgery", "blood thinner before surgery", "operation se pehle heart", "heart patient anaesthesia safe", "surgery myths hindi", "anaesthesia hindi", "surgery hindi", "OT kisse", "doctor cartoon", "surgerysaathi", "health hindi", "patient education", "shorts"]
+ }
+}
