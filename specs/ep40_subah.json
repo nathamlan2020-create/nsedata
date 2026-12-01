@@ -1,0 +1,45 @@
+{
+ "slug": "ep40_subah",
+ "num": 40,
+ "layout": "ot",
+ "patient": "uncle",
+ "topic": "Subah pehla operation sabse safe?",
+ "category": "time",
+ "intro": ["SUBAH PEHLA?", "SABSE SAFE?", "Operation ke time ka sach"],
+ "q_vo": [["डॉक्टर मैडम...", 0.22], ["सुबह का पहला ऑपरेशन,", 0.06], ["सबसे सेफ़ होता है ना?", 0.1]],
+ "a_vo": [["नहीं अंकल,", 0.1], ["टीम हर समय,", 0.06], ["पूरी तैयार रहती है।", 0.1]],
+ "f_vo": [
+  ["सच क्या है?", 0.3],
+  ["छोटे बच्चे और शुगर वाले,", 0.06],
+  ["अक्सर पहले रखे जाते हैं।", 0.2],
+  ["इमरजेंसी आ जाए तो,", 0.06],
+  ["समय आगे-पीछे हो सकता है।", 0.2],
+  ["हर ऑपरेशन से पहले,", 0.06],
+  ["सेफ़्टी चेकलिस्ट होती है।", 0.2],
+  ["देर हो जाए तो,", 0.06],
+  ["खुद से कुछ मत खाइए, पूछिए।", 0.1]
+ ],
+ "bullet_starts": [1, 3, 5, 7],
+ "switch_bullet": 2,
+ "q_bubble": ["Subah ka pehla", "operation sabse", "safe hota hai na?"],
+ "a_bubble": ["Nahi Uncle, team", "har samay poori", "taiyaar rehti hai."],
+ "bullets": [
+  "Bachche, sugar wale aksar pehle",
+  "Emergency se time badal sakta",
+  "Har operation se pehle checklist",
+  "Der ho? Khud se kuch na khaayein"
+ ],
+ "cap": {
+  "q": "Uncle: \"Doctor Madam, subah ka pehla operation sabse safe hota hai na?\"",
+  "a": "Dr Saathi: \"Nahi Uncle, team har samay poori taiyaar rehti hai.\"",
+  "f": "Chhote bachche aur sugar wale aksar pehle rakhe jaate hain. Emergency aa jaaye toh samay aage-peeche ho sakta hai.",
+  "f2": "Har operation se pehle safety checklist hoti hai. Der ho jaaye toh khud se kuch mat khaaiye, poochhiye."
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Subah ka pehla operation hi sabse safe? 🌅 | Dr Saathi ke OT Kisse #40 #shorts",
+  "description": "Uncle ne poocha: \"Subah ka pehla operation sabse safe hota hai na?\" 🌅\nDr Saathi ne kaha: Nahi Uncle, team har samay poori taiyaar rehti hai. 💚\n\nSach kya hai?\n✅ Chhote bachche aur sugar (diabetes) wale mareez aksar list mein pehle rakhe jaate hain\n✅ Emergency case aa jaaye toh operation ka samay aage-peeche ho sakta hai\n✅ Har operation se pehle, kisi bhi samay, team safety checklist karti hai\n✅ Operation mein der ho jaaye toh khud se kuch na khaayein-piyein — doctor ya nurse se poochhiye\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #SurgeryTips #HealthHindi #Shorts",
+  "tags": ["subah ka operation", "morning surgery safe", "operation ka time", "first case of the day surgery", "operation list order", "operation late kyun hota hai", "surgical safety checklist", "operation se pehle khaali pet", "surgery myths hindi", "anaesthesia hindi", "surgery hindi", "OT kisse", "doctor cartoon", "surgerysaathi", "health hindi", "patient education", "shorts"]
+ }
+}
