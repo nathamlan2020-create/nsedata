@@ -39,3 +39,4 @@
 2026-11-29 | 38 | Saans ki bimari (asthma) aur operation | ep38_asthma + ep38_asthma_bn
 2026-11-30 | 39 | Dil ki bimari aur operation se pehle | ep39_dil + ep39_dil_bn
 2026-12-01 | 40 | Subah pehla operation sabse safe? | ep40_subah + ep40_subah_bn
+2026-12-02 | 41 | Khoon patla karne ki dawa kab band | ep41_khoon + ep41_khoon_bn

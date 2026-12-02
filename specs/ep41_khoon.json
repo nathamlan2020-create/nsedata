@@ -1,0 +1,45 @@
+{
+ "slug": "ep41_khoon",
+ "num": 41,
+ "layout": "ot",
+ "patient": "dadi",
+ "topic": "Khoon patla karne ki dawa kab band",
+ "category": "pre",
+ "intro": ["KHOON PATLA", "DAWA BAND?", "Operation se pehle ka sach"],
+ "q_vo": [["डॉक्टर मैडम...", 0.22], ["मैं खून पतला करने की दवा लेती हूँ,", 0.06], ["कब बंद करूँ?", 0.1]],
+ "a_vo": [["दादी, खुद से,", 0.06], ["बंद मत कीजिए।", 0.1], ["डॉक्टर बताएँगे।", 0.1]],
+ "f_vo": [
+  ["सच क्या है?", 0.3],
+  ["डॉक्टर को ज़रूर बताइए,", 0.06],
+  ["कि आप ये दवा लेती हैं।", 0.2],
+  ["बंद करनी है या नहीं,", 0.06],
+  ["ये डॉक्टर तय करते हैं।", 0.2],
+  ["कई मरीज़ों की दवा,", 0.06],
+  ["चालू भी रहती है।", 0.2],
+  ["जड़ी-बूटी और सप्लीमेंट भी,", 0.06],
+  ["डॉक्टर को बताइए।", 0.1]
+ ],
+ "bullet_starts": [1, 3, 5, 7],
+ "switch_bullet": 2,
+ "q_bubble": ["Khoon patla karne", "ki dawa leti hoon,", "kab band karoon?"],
+ "a_bubble": ["Dadi, khud se band", "mat kijiye. Doctor", "batayenge."],
+ "bullets": [
+  "Doctor ko dawa zaroor bataayein",
+  "Band karni hai? Doctor tay karein",
+  "Kai mareezon ki dawa chalti rehti",
+  "Jadi-booti bhi doctor ko bataayein"
+ ],
+ "cap": {
+  "q": "Dadi: \"Doctor Madam, main khoon patla karne ki dawa leti hoon, kab band karoon?\"",
+  "a": "Dr Saathi: \"Dadi, khud se band mat kijiye. Doctor batayenge.\"",
+  "f": "Doctor ko zaroor bataaiye ki aap yeh dawa leti hain. Band karni hai ya nahi, yeh doctor tay karte hain.",
+  "f2": "Kai mareezon ki dawa chaalu bhi rehti hai. Jadi-booti aur supplement bhi doctor ko bataaiye."
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Khoon patla karne ki dawa kab band karein? 💊 | Dr Saathi ke OT Kisse #41 #shorts",
+  "description": "Dadi ne poocha: \"Main khoon patla karne ki dawa leti hoon, operation se pehle kab band karoon?\" 💊\nDr Saathi ne kaha: Dadi, khud se band mat kijiye. Doctor batayenge. 💚\n\nSach kya hai?\n✅ Operation se pehle doctor ko zaroor bataaiye ki aap khoon patla karne ki dawa leti/lete hain\n✅ Dawa band karni hai ya nahi, aur kab — yeh sirf aapke doctor tay karte hain\n✅ Kai mareezon ki dawa operation ke samay bhi chaalu rehti hai — har mareez ke liye alag\n✅ Jadi-booti, desi nuskhe aur supplement bhi doctor ko bataaiye\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #SurgeryTips #HealthHindi #Shorts",
+  "tags": ["khoon patla karne ki dawa", "blood thinner before surgery", "operation se pehle dawa band", "blood thinner kab band karein", "anticoagulant surgery", "aspirin before surgery", "herbal supplements surgery", "operation ki taiyaari", "pre anaesthesia checkup", "surgery myths hindi", "anaesthesia hindi", "surgery hindi", "OT kisse", "doctor cartoon", "surgerysaathi", "health hindi", "patient education", "shorts"]
+ }
+}
