@@ -1,0 +1,45 @@
+{
+ "slug": "ep42_peshab",
+ "num": 42,
+ "layout": "ot",
+ "patient": "uncle",
+ "topic": "Operation ke baad peshab nahi aa raha?",
+ "category": "post",
+ "intro": ["PESHAB NAHI", "AA RAHA?", "Operation ke baad ka sach"],
+ "q_vo": [["डॉक्टर मैडम...", 0.22], ["ऑपरेशन के बाद,", 0.06], ["पेशाब नहीं आ रहा!", 0.1]],
+ "a_vo": [["घबराइए मत अंकल!", 0.15], ["ये अक्सर होता है,", 0.06], ["और ठीक हो जाता है।", 0.1]],
+ "f_vo": [
+  ["सच क्या है?", 0.3],
+  ["एनेस्थीसिया और दर्द की दवा से,", 0.06],
+  ["पेशाब कुछ देर रुक सकता है।", 0.2],
+  ["पेशाब न आए,", 0.06],
+  ["तो नर्स को तुरंत बताइए।", 0.2],
+  ["ज़रूरत हो तो कैथेटर से,", 0.06],
+  ["ब्लैडर खाली करते हैं।", 0.2],
+  ["ज़्यादातर लोगों में,", 0.06],
+  ["ये ठीक हो जाता है।", 0.1]
+ ],
+ "bullet_starts": [1, 3, 5, 7],
+ "switch_bullet": 2,
+ "q_bubble": ["Operation ke baad", "peshab nahi aa", "raha!"],
+ "a_bubble": ["Ghabraiye mat Uncle!", "Yeh aksar hota hai,", "theek ho jaata hai."],
+ "bullets": [
+  "Anaesthesia/dawa se ruk sakta hai",
+  "Peshab na aaye? Nurse ko bataayein",
+  "Zaroorat ho toh catheter lagta",
+  "Zyadatar log theek ho jaate hain"
+ ],
+ "cap": {
+  "q": "Uncle: \"Doctor Madam, operation ke baad peshab nahi aa raha!\"",
+  "a": "Dr Saathi: \"Ghabraiye mat Uncle! Yeh aksar hota hai, aur theek ho jaata hai.\"",
+  "f": "Anaesthesia aur dard ki dawa se peshab kuch der ruk sakta hai. Peshab na aaye, toh nurse ko turant bataaiye.",
+  "f2": "Zaroorat ho toh catheter se bladder khaali karte hain. Zyadatar logon mein yeh theek ho jaata hai."
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Operation ke baad peshab nahi aa raha? 🚻 | Dr Saathi ke OT Kisse #42 #shorts",
+  "description": "Uncle ne poocha: \"Operation ke baad peshab nahi aa raha!\" 🚻\nDr Saathi ne kaha: Ghabraiye mat Uncle! Yeh aksar hota hai, aur theek ho jaata hai. 💚\n\nSach kya hai?\n✅ Anaesthesia aur dard ki dawa se operation ke baad peshab kuch der ruk sakta hai\n✅ Peshab na aaye ya pet ke neeche dard ho, toh nurse/doctor ko turant bataaiye\n✅ Zaroorat ho toh patli nali (catheter) se bladder khaali kiya jaata hai\n✅ Zyadatar logon mein yeh dikkat theek ho jaati hai\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #SurgeryTips #HealthHindi #Shorts",
+  "tags": ["operation ke baad peshab nahi aa raha", "urine retention after surgery", "peshab rukna", "postoperative urinary retention", "catheter kyun lagate hain", "operation ke baad dikkat", "spinal anaesthesia ke baad peshab", "after surgery care hindi", "surgery myths hindi", "anaesthesia hindi", "surgery hindi", "OT kisse", "doctor cartoon", "surgerysaathi", "health hindi", "patient education", "shorts"]
+ }
+}
