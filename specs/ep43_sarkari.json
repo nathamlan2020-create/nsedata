@@ -1,0 +1,45 @@
+{
+ "slug": "ep43_sarkari",
+ "num": 43,
+ "layout": "ot",
+ "patient": "didi",
+ "topic": "Sarkari hospital mein anaesthesia safe nahi?",
+ "category": "place",
+ "intro": ["SARKARI", "HOSPITAL?", "Anaesthesia safety ka sach"],
+ "q_vo": [["डॉक्टर मैडम...", 0.22], ["सरकारी अस्पताल में,", 0.06], ["एनेस्थीसिया सेफ नहीं?", 0.1]],
+ "a_vo": [["ऐसा नहीं है दीदी!", 0.15], ["सेफ्टी नियमों से होती है,", 0.06], ["अस्पताल के नाम से नहीं।", 0.1]],
+ "f_vo": [
+  ["सच क्या है?", 0.3],
+  ["सेफ्टी के नियम,", 0.06],
+  ["हर अस्पताल के लिए एक हैं।", 0.2],
+  ["ट्रेंड एनेस्थीसिया डॉक्टर,", 0.06],
+  ["पूरे समय साथ रहते हैं।", 0.2],
+  ["ऑक्सीजन और बीपी पर,", 0.06],
+  ["लगातार नज़र रहती है।", 0.2],
+  ["ऑपरेशन से पहले,", 0.06],
+  ["सेफ्टी चेकलिस्ट होती है।", 0.1]
+ ],
+ "bullet_starts": [1, 3, 5, 7],
+ "switch_bullet": 2,
+ "q_bubble": ["Sarkari hospital mein", "anaesthesia safe", "nahi?"],
+ "a_bubble": ["Aisa nahi hai Didi!", "Safety niyamon se hai,", "hospital ke naam se nahi"],
+ "bullets": [
+  "Safety niyam har hospital mein ek",
+  "Trained doctor poore samay saath",
+  "Oxygen, BP par lagaataar nazar",
+  "Pehle safety checklist hoti hai"
+ ],
+ "cap": {
+  "q": "Didi: \"Doctor Madam, sarkari hospital mein anaesthesia safe nahi?\"",
+  "a": "Dr Saathi: \"Aisa nahi hai Didi! Safety niyamon se hoti hai, hospital ke naam se nahi.\"",
+  "f": "Safety ke niyam har hospital ke liye ek hain. Trained anaesthesia doctor poore samay saath rehte hain.",
+  "f2": "Oxygen aur BP par lagaataar nazar rehti hai. Operation se pehle safety checklist hoti hai."
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Sarkari hospital mein anaesthesia safe nahi? 🏥 | Dr Saathi ke OT Kisse #43 #shorts",
+  "description": "Didi ne poocha: \"Sarkari hospital mein anaesthesia safe nahi?\" 🏥\nDr Saathi ne kaha: Aisa nahi hai Didi! Safety niyamon se hoti hai, hospital ke naam se nahi. 💚\n\nSach kya hai?\n✅ Anaesthesia safety ke international niyam (WHO-WFSA) har hospital ke liye ek jaise hain — sarkari ho ya private\n✅ Trained anaesthesia doctor operation ke poore samay aapke saath rehte hain\n✅ Oxygen (pulse oximeter) aur BP par lagaataar nazar rakhi jaati hai\n✅ Operation se pehle safety checklist hoti hai — apne sawaal checkup mein zaroor poochhiye\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #SurgeryTips #HealthHindi #Shorts",
+  "tags": ["sarkari hospital mein operation", "government hospital anaesthesia safe", "sarkari hospital safe hai kya", "anaesthesia safety", "anaesthesia safe hai kya", "operation se pehle darr", "surgical safety checklist", "anaesthesia doctor kya karte hain", "surgery myths hindi", "anaesthesia hindi", "surgery hindi", "OT kisse", "doctor cartoon", "surgerysaathi", "health hindi", "patient education", "shorts"]
+ }
+}

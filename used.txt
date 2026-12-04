@@ -41,3 +41,4 @@
 2026-12-01 | 40 | Subah pehla operation sabse safe? | ep40_subah + ep40_subah_bn
 2026-12-02 | 41 | Khoon patla karne ki dawa kab band | ep41_khoon + ep41_khoon_bn
 2026-12-03 | 42 | Operation ke baad peshab nahi aa raha? | ep42_peshab + ep42_peshab_bn
+2026-12-04 | 43 | Sarkari hospital mein anaesthesia safe nahi? | ep43_sarkari + ep43_sarkari_bn
