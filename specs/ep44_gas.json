@@ -1,0 +1,45 @@
+{
+ "slug": "ep44_gas",
+ "num": 44,
+ "layout": "ot",
+ "patient": "uncle",
+ "topic": "Operation ke baad gas/pet phoolna",
+ "category": "post",
+ "intro": ["PET PHOOLA?", "GAS BANI!", "Operation ke baad gas ka sach"],
+ "q_vo": [["डॉक्टर मैडम...", 0.22], ["ऑपरेशन के बाद पेट फूला है,", 0.06], ["कुछ गड़बड़ है क्या?", 0.1]],
+ "a_vo": [["घबराइए नहीं अंकल!", 0.15], ["थोड़ी गैस आम बात है,", 0.06], ["पेट धीरे-धीरे चालू होता है।", 0.1]],
+ "f_vo": [
+  ["सच क्या है?", 0.3],
+  ["ऑपरेशन के बाद,", 0.06],
+  ["पेट थोड़ा सुस्त रहता है।", 0.2],
+  ["गैस निकलना,", 0.06],
+  ["अच्छा संकेत है।", 0.2],
+  ["डॉक्टर की सलाह से,", 0.06],
+  ["जल्दी चलना-फिरना मदद करता है।", 0.2],
+  ["पेट बहुत फूले या उल्टी हो,", 0.06],
+  ["तो तुरंत डॉक्टर को बताइए।", 0.1]
+ ],
+ "bullet_starts": [1, 3, 5, 7],
+ "switch_bullet": 2,
+ "q_bubble": ["Operation ke baad", "pet phoola hai,", "kuch gadbad hai?"],
+ "a_bubble": ["Ghabraiye nahi Uncle!", "Thodi gas aam baat hai,", "pet dheere chalu hota"],
+ "bullets": [
+  "Pet kuch samay sust rehta hai",
+  "Gas nikalna achha sanket hai",
+  "Doctor ki salah se chaliye",
+  "Pet bahut phoole? Turant bataiye"
+ ],
+ "cap": {
+  "q": "Uncle: \"Doctor Madam, operation ke baad pet phoola hai, kuch gadbad hai kya?\"",
+  "a": "Dr Saathi: \"Ghabraiye nahi Uncle! Thodi gas aam baat hai, pet dheere-dheere chalu hota hai.\"",
+  "f": "Operation ke baad pet thoda sust rehta hai. Gas nikalna achha sanket hai.",
+  "f2": "Doctor ki salah se jaldi chalna-phirna madad karta hai. Pet bahut phoole ya ulti ho, toh turant doctor ko bataiye."
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Operation ke baad pet phoolna, gas? 🎈 | Dr Saathi ke OT Kisse #44 #shorts",
+  "description": "Uncle ne poocha: \"Operation ke baad pet phoola hai, kuch gadbad hai kya?\" 🎈\nDr Saathi ne kaha: Ghabraiye nahi Uncle! Thodi gas aam baat hai, pet dheere-dheere chalu hota hai. 💚\n\nSach kya hai?\n✅ Operation ke baad pet (aanton) ki chaal kuch samay sust aur upar-neeche rehti hai\n✅ Gas nikalna achha sanket hai ki pet theek ho raha hai — nurse ko zaroor bataiye\n✅ Doctor ki salah se jaldi chalna-phirna aur doctor ki batayi timing par thoda-thoda khaana-peena madad karta hai\n✅ Pet bahut phoolna, dard badhna ya ulti ho toh turant doctor ko bataiye\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #SurgeryTips #HealthHindi #Shorts",
+  "tags": ["operation ke baad gas", "operation ke baad pet phoolna", "surgery ke baad gas problem", "pet mein gas after surgery", "gas after surgery", "bloating after surgery", "operation ke baad kya karein", "surgery recovery tips hindi", "operation ke baad chalna", "anaesthesia hindi", "surgery hindi", "surgery myths hindi", "OT kisse", "doctor cartoon", "surgerysaathi", "health hindi", "patient education", "shorts"]
+ }
+}
