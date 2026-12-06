@@ -43,3 +43,4 @@
 2026-12-03 | 42 | Operation ke baad peshab nahi aa raha? | ep42_peshab + ep42_peshab_bn
 2026-12-04 | 43 | Sarkari hospital mein anaesthesia safe nahi? | ep43_sarkari + ep43_sarkari_bn
 2026-12-05 | 44 | Operation ke baad gas/pet phoolna | ep44_gas + ep44_gas_bn
+2026-12-06 | 45 | Operation ke baad kab khaana shuru | ep45_khaana + ep45_khaana_bn

@@ -1,0 +1,45 @@
+{
+ "slug": "ep45_khaana",
+ "num": 45,
+ "layout": "ot",
+ "patient": "dadi",
+ "topic": "Operation ke baad kab khaana shuru",
+ "category": "post",
+ "intro": ["KAI DIN", "BHOOKHE RAHO?", "Operation ke baad khaane ka sach"],
+ "q_vo": [["डॉक्टर मैडम...", 0.22], ["ऑपरेशन के बाद,", 0.06], ["कई दिन भूखा रहना पड़ेगा?", 0.1]],
+ "a_vo": [["नहीं दादी!", 0.15], ["अक्सर जल्दी खाना-पीना,", 0.06], ["थोड़ा-थोड़ा शुरू हो जाता है।", 0.1]],
+ "f_vo": [
+  ["सच क्या है?", 0.3],
+  ["कब शुरू करना है,", 0.06],
+  ["ऑपरेशन पर निर्भर है।", 0.2],
+  ["डॉक्टर की बताई टाइमिंग पर,", 0.06],
+  ["जल्दी पीना शुरू होता है।", 0.2],
+  ["फिर धीरे-धीरे,", 0.06],
+  ["पूरा खाना मिलता है।", 0.2],
+  ["अच्छा खाना ताकत देता है,", 0.06],
+  ["जल्दी ठीक होने में मदद करता है।", 0.1]
+ ],
+ "bullet_starts": [1, 3, 5, 7],
+ "switch_bullet": 2,
+ "q_bubble": ["Operation ke baad", "kai din bhookha", "rehna padega?"],
+ "a_bubble": ["Nahi Dadi!", "Aksar jaldi khaana-", "peena shuru hota hai"],
+ "bullets": [
+  "Timing operation par nirbhar",
+  "Doctor ki timing par peena",
+  "Phir dheere-dheere poora khaana",
+  "Achha khaana = jaldi recovery"
+ ],
+ "cap": {
+  "q": "Dadi: \"Doctor Madam, operation ke baad kai din bhookha rehna padega?\"",
+  "a": "Dr Saathi: \"Nahi Dadi! Aksar jaldi khaana-peena thoda-thoda shuru ho jaata hai.\"",
+  "f": "Kab shuru karna hai, operation par nirbhar hai. Doctor ki batayi timing par jaldi peena shuru hota hai.",
+  "f2": "Phir dheere-dheere poora khaana milta hai. Achha khaana taakat deta hai, jaldi theek hone mein madad karta hai."
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Operation ke baad kab khaana shuru? 🍲 | Dr Saathi ke OT Kisse #45 #shorts",
+  "description": "Dadi ne poocha: \"Operation ke baad kai din bhookha rehna padega?\" 🍲\nDr Saathi ne kaha: Nahi Dadi! Aksar jaldi khaana-peena thoda-thoda shuru ho jaata hai. 💚\n\nSach kya hai?\n✅ Kab khaana-peena shuru karna hai, yeh aapke operation ke type par nirbhar karta hai — doctor batayenge\n✅ Kai operations ke baad doctor ki batayi timing par jaldi peena shuru karne ko kaha jaata hai\n✅ Phir dheere-dheere halke se poore khaane tak badhte hain\n✅ Achha khaana taakat deta hai, infection ka khatra kam karta hai aur jaldi theek hone mein madad karta hai\nUlti ya pet mein zyada dard ho toh turant doctor ya nurse ko bataiye.\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #SurgeryTips #HealthHindi #Shorts",
+  "tags": ["operation ke baad khaana", "operation ke baad kab khana khaye", "surgery ke baad khana", "operation ke baad kya khaye", "eating after surgery", "food after surgery", "diet after surgery hindi", "surgery recovery tips hindi", "operation ke baad kya karein", "anaesthesia hindi", "surgery hindi", "surgery myths hindi", "OT kisse", "doctor cartoon", "surgerysaathi", "health hindi", "patient education", "shorts"]
+ }
+}
