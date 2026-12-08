@@ -1,0 +1,134 @@
+{
+ "slug": "ep47_taanke",
+ "num": 47,
+ "layout": "ot",
+ "patient": "dadi",
+ "topic": "Taanke (stitches) ki dekhbhaal",
+ "category": "post",
+ "intro": [
+  "TAANKE?",
+  "KAISE SAMBHALEIN",
+  "Ghaav ki dekhbhaal ka sach"
+ ],
+ "q_vo": [
+  [
+   "डॉक्टर मैडम...",
+   0.22
+  ],
+  [
+   "टाँकों की देखभाल,",
+   0.06
+  ],
+  [
+   "कैसे करूँ बेटा?",
+   0.1
+  ]
+ ],
+ "a_vo": [
+  [
+   "आसान है दादी!",
+   0.15
+  ],
+  [
+   "घाव साफ़ और सूखा रखिए,",
+   0.06
+  ],
+  [
+   "डॉक्टर की बताई टाइमिंग से।",
+   0.1
+  ]
+ ],
+ "f_vo": [
+  [
+   "सच क्या है?",
+   0.3
+  ],
+  [
+   "आमतौर पर पहले दो दिन,",
+   0.06
+  ],
+  [
+   "घाव और पट्टी सूखे रखिए।",
+   0.2
+  ],
+  [
+   "फिर नहाइए, घाव मत रगड़िए,",
+   0.06
+  ],
+  [
+   "साफ़ तौलिये से थपथपाइए।",
+   0.2
+  ],
+  [
+   "हाथ धोकर ही छूइए,",
+   0.06
+  ],
+  [
+   "टाँके खुजलाइए मत।",
+   0.2
+  ],
+  [
+   "लाली, सूजन, पस या बुखार हो,",
+   0.06
+  ],
+  [
+   "तो तुरंत डॉक्टर को दिखाइए।",
+   0.1
+  ]
+ ],
+ "bullet_starts": [
+  1,
+  3,
+  5,
+  7
+ ],
+ "switch_bullet": 2,
+ "q_bubble": [
+  "Taankon ki dekhbhaal",
+  "kaise karoon",
+  "beta?"
+ ],
+ "a_bubble": [
+  "Aasaan hai Dadi!",
+  "Saaf aur sookha",
+  "rakhiye!"
+ ],
+ "bullets": [
+  "Pehle 2 din ghaav sookha rakhein",
+  "Ghaav ragdein nahi, thapthapaayein",
+  "Haath dhokar hi chhooein",
+  "Laali, pus, bukhaar: turant doctor"
+ ],
+ "cap": {
+  "q": "Dadi: \"Doctor Madam, taankon ki dekhbhaal kaise karoon beta?\"",
+  "a": "Dr Saathi: \"Aasaan hai Dadi! Ghaav saaf aur sookha rakhiye, doctor ki batayi timing se.\"",
+  "f": "Aam taur par pehle do din ghaav aur patti sookhe rakhiye. Phir nahaiye, ghaav mat ragdiye, tauliye se thapthapaiye.",
+  "f2": "Haath dhokar hi chhooiye, taanke khujlaaiye mat. Laali, soojan, pus ya bukhaar ho toh turant doctor ko dikhaiye."
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Operation ke taanke kaise sambhalein? 🩹 | Dr Saathi ke OT Kisse #47 #shorts",
+  "description": "Dadi ne poocha: \"Taankon ki dekhbhaal kaise karoon?\" 🩹\nDr Saathi ne kaha: Aasaan hai Dadi! Ghaav saaf aur sookha rakhiye, doctor ki batayi timing se. 💚\n\nSach kya hai?\n✅ Aam taur par pehle 2 din (48 ghante) ghaav aur patti sookhe rakhein — aapke doctor/nurse jo kahein wahi maaniye\n✅ Uske baad nahaana theek hai (shower behtar); ghaav ragdein nahi, saaf tauliye se halke se thapthapaayein\n✅ Ghaav chhoone ya patti badalne se pehle haath dhoyein; taanke khujlaayein ya khinchein nahi\n✅ Laali, soojan, pus, badbu, badhta dard ya bukhaar ho — turant doctor ko dikhaiye\nTaanke kab nikalenge, yeh aapke doctor batayenge.\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #SurgeryTips #HealthHindi #Shorts",
+  "tags": [
+   "taanke ki dekhbhaal",
+   "operation ke baad taanke",
+   "stitches care hindi",
+   "ghaav ki dekhbhaal",
+   "operation ke baad nahana",
+   "wound care after surgery",
+   "stitches infection signs",
+   "surgical wound care",
+   "operation ke baad dhyan",
+   "surgery tips hindi",
+   "anaesthesia hindi",
+   "surgery hindi",
+   "OT kisse",
+   "doctor cartoon",
+   "surgerysaathi",
+   "health hindi",
+   "patient education",
+   "shorts"
+  ]
+ }
+}
