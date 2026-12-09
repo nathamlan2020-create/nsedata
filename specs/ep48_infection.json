@@ -1,0 +1,45 @@
+{
+ "slug": "ep48_infection",
+ "num": 48,
+ "layout": "ot",
+ "patient": "uncle",
+ "topic": "Ghav mein infection ke lakshan",
+ "category": "post",
+ "intro": ["GHAAV MEIN", "INFECTION?", "Pehchaan ke 4 sanket"],
+ "q_vo": [["डॉक्टर मैडम...", 0.22], ["घाव में इन्फेक्शन,", 0.06], ["कैसे पहचानूँ?", 0.1]],
+ "a_vo": [["आसान है अंकल!", 0.15], ["घाव रोज़ ध्यान से देखिए,", 0.06], ["बदलाव दिखे तो डॉक्टर।", 0.1]],
+ "f_vo": [
+  ["सच क्या है?", 0.3],
+  ["घाव के आसपास लाली,", 0.06],
+  ["सूजन या गर्माहट।", 0.2],
+  ["घाव से पस निकले,", 0.06],
+  ["या बदबू आए।", 0.2],
+  ["बुखार हो, दर्द बढ़े,", 0.06],
+  ["या घाव खुलने लगे।", 0.2],
+  ["ज़्यादातर पहले तीस दिन में।", 0.06],
+  ["तुरंत डॉक्टर को दिखाइए।", 0.1]
+ ],
+ "bullet_starts": [1, 3, 5, 7],
+ "switch_bullet": 2,
+ "q_bubble": ["Ghaav mein infection", "kaise pehchaanoon,", "Doctor Madam?"],
+ "a_bubble": ["Aasaan hai Uncle!", "Roz ghaav dekhiye,", "badlaav ho toh doctor!"],
+ "bullets": [
+  "Laali, soojan ya garmaahat",
+  "Pus nikle ya badbu aaye",
+  "Bukhaar, badhta dard, ghaav khule",
+  "Aksar 30 din mein: turant doctor"
+ ],
+ "cap": {
+  "q": "Uncle: \"Doctor Madam, ghaav mein infection kaise pehchaanoon?\"",
+  "a": "Dr Saathi: \"Aasaan hai Uncle! Ghaav roz dhyaan se dekhiye, badlaav dikhe toh doctor.\"",
+  "f": "Ghaav ke aaspaas laali, soojan ya garmaahat. Ghaav se pus nikle, ya badbu aaye.",
+  "f2": "Bukhaar ho, dard badhe, ya ghaav khulne lage. Zyaadatar pehle tees din mein. Turant doctor ko dikhaiye."
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Ghaav mein infection kaise pehchaanein? 🔍 | Dr Saathi ke OT Kisse #48 #shorts",
+  "description": "Uncle ne poocha: \"Ghaav mein infection kaise pehchaanoon?\" 🔍\nDr Saathi ne kaha: Aasaan hai Uncle! Ghaav roz dhyaan se dekhiye, badlaav dikhe toh doctor. 💚\n\nSach kya hai?\n✅ Ghaav ke aaspaas laali, soojan, ya chhoone par garam lagna\n✅ Ghaav se pus (peela/hara paani) nikalna ya badbu aana\n✅ Bukhaar, tabiyat kharab lagna, badhta dard, ya ghaav ka khul jaana\n✅ Zyaadatar wound infection operation ke pehle 30 din mein dikhte hain — koi bhi sanket dikhe toh turant doctor ko dikhaiye\nKhud se koi dawa shuru na karein — doctor se poochhiye.\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #SurgeryTips #HealthHindi #Shorts",
+  "tags": ["ghaav mein infection", "wound infection signs", "operation ke baad infection", "taanke mein pus", "surgical site infection", "ghaav ki dekhbhaal", "operation ke baad bukhaar", "wound care after surgery", "infection ke lakshan", "surgery tips hindi", "anaesthesia hindi", "surgery hindi", "OT kisse", "doctor cartoon", "surgerysaathi", "health hindi", "patient education", "shorts"]
+ }
+}
