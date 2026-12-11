@@ -1,0 +1,63 @@
+{
+ "slug": "ep50_bukhaar",
+ "num": 50,
+ "layout": "ot",
+ "patient": "dadi",
+ "topic": "Operation ke baad bukhaar: kab chinta karein",
+ "category": "post",
+ "intro": ["OPERATION KE", "BAAD BUKHAAR?", "Kab chinta, kab nahi"],
+ "q_vo": [["डॉक्टर मैडम...", 0.22], ["ऑपरेशन के बाद बुखार,", 0.06], ["क्या ये ख़तरा है?", 0.1]],
+ "a_vo": [["हर बार नहीं दादी!", 0.15], ["शुरू में हल्का बुखार,", 0.06], ["अक्सर शरीर का जवाब है।", 0.1]],
+ "f_vo": [
+  ["सच क्या है?", 0.3],
+  ["पहले दो दिन,", 0.06],
+  ["हल्का बुखार हो सकता है।", 0.2],
+  ["घाव लाल, सूजा, या पस,", 0.06],
+  ["तो इन्फेक्शन हो सकता है।", 0.2],
+  ["खाँसी, या पेशाब में जलन,", 0.06],
+  ["साथ में बुखार, तो दिखाइए।", 0.2],
+  ["ख़ुद से दवा मत लीजिए,", 0.06],
+  ["डॉक्टर से पूछिए।", 0.1]
+ ],
+ "bullet_starts": [1, 3, 5, 7],
+ "switch_bullet": 2,
+ "q_bubble": ["Operation ke baad", "bukhaar... kya yeh", "khatra hai?"],
+ "a_bubble": ["Har baar nahi Dadi!", "Shuru mein halka", "bukhaar ho sakta hai"],
+ "bullets": [
+  "Pehle 2 din halka bukhaar: aam",
+  "Ghav laal, sooja, pus? Dikhaiye",
+  "Khaansi, peshab jalan? Dikhaiye",
+  "Dawa? Pehle doctor se poochhiye"
+ ],
+ "cap": {
+  "q": "Dadi: \"Doctor Madam, operation ke baad bukhaar... kya yeh khatra hai?\"",
+  "a": "Dr Saathi: \"Har baar nahi Dadi! Shuru mein halka bukhaar aksar shareer ka jawaab hai.\"",
+  "f": "Pehle do din halka bukhaar ho sakta hai. Ghav laal, sooja ya pus ho, toh infection ho sakta hai.",
+  "f2": "Khaansi ya peshab mein jalan ke saath bukhaar, toh dikhaiye. Khud se dawa mat lijiye, doctor se poochhiye."
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Operation ke baad bukhaar: kab chinta karein? 🌡️ | Dr Saathi ke OT Kisse #50 #shorts",
+  "description": "Dadi ne poocha: \"Operation ke baad bukhaar... kya yeh khatra hai?\" 🌡️\nDr Saathi ne kaha: Har baar nahi Dadi! Shuru mein halka bukhaar aksar shareer ka operation par jawaab hota hai. 💚\n\nSach kya hai?\n✅ Operation ke pehle 2 din halka bukhaar ho sakta hai\n✅ Ghav laal, sooja, garam ya pus nikle aur bukhaar ho — infection ho sakta hai, turant doctor ko dikhaiye\n✅ Khaansi, saans phoolna ya peshab mein jalan ke saath bukhaar — turant doctor ko dikhaiye\n✅ Khud se koi dawa shuru mat kijiye — doctor se poochhiye\nBukhaar kam na ho ya badhta jaaye, toh der na karein, apne doctor se sampark karein.\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #SurgeryTips #HealthHindi #Shorts",
+  "tags": [
+   "operation ke baad bukhaar",
+   "fever after surgery",
+   "post operative fever",
+   "surgery ke baad bukhar kyun",
+   "ghav mein infection",
+   "wound infection signs",
+   "operation ke baad kya dhyan rakhein",
+   "after surgery care hindi",
+   "surgery recovery tips",
+   "surgery myths hindi",
+   "anaesthesia hindi",
+   "surgery hindi",
+   "OT kisse",
+   "doctor cartoon",
+   "surgerysaathi",
+   "patient education",
+   "shorts"
+  ]
+ }
+}

@@ -48,3 +48,4 @@
 2026-12-08 | 47 | Taanke (stitches) ki dekhbhaal | ep47_taanke + ep47_taanke_bn
 2026-12-09 | 48 | Ghav mein infection ke lakshan | ep48_infection + ep48_infection_bn
 2026-12-10 | 49 | Bade shehar mein hi operation karwana chahiye? | ep49_shehar + ep49_shehar_bn
+2026-12-11 | 50 | Operation ke baad bukhaar: kab chinta karein | ep50_bukhaar + ep50_bukhaar_bn
