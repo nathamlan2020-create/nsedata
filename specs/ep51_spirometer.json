@@ -1,0 +1,63 @@
+{
+ "slug": "ep51_spirometer",
+ "num": 51,
+ "layout": "ot",
+ "patient": "uncle",
+ "topic": "Operation ke baad saans ki exercise (spirometer)",
+ "category": "post",
+ "intro": ["YEH BALLS WALA", "KHILAUNA?", "Operation ke baad saans ki exercise"],
+ "q_vo": [["डॉक्टर मैडम...", 0.22], ["ऑपरेशन के बाद,", 0.06], ["ये गेंद वाला खिलौना क्यों?", 0.1]],
+ "a_vo": [["खिलौना नहीं अंकल!", 0.15], ["ये फेफड़ों की,", 0.06], ["कसरत है।", 0.1]],
+ "f_vo": [
+  ["सच क्या है?", 0.3],
+  ["गहरी साँस से,", 0.06],
+  ["फेफड़े पूरे खुलते हैं।", 0.2],
+  ["साँस तीन से पाँच सेकंड,", 0.06],
+  ["रोकिए, फिर धीरे छोड़िए।", 0.2],
+  ["जागते समय हर घंटे,", 0.06],
+  ["या जैसा डॉक्टर बताएँ।", 0.2],
+  ["खाँसते समय घाव पर,", 0.06],
+  ["तकिया दबाकर रखिए।", 0.1]
+ ],
+ "bullet_starts": [1, 3, 5, 7],
+ "switch_bullet": 2,
+ "q_bubble": ["Operation ke baad", "yeh balls wala", "khilauna kyun?"],
+ "a_bubble": ["Khilauna nahi Uncle!", "Yeh phephdon ki", "kasrat hai"],
+ "bullets": [
+  "Gehri saans: phephde khulte hain",
+  "3-5 second rokiye, dheere chhodiye",
+  "Jaagte waqt har ghante kijiye",
+  "Khaansi: ghav par takiya dabaiye"
+ ],
+ "cap": {
+  "q": "Uncle: \"Doctor Madam, operation ke baad yeh balls wala khilauna kyun?\"",
+  "a": "Dr Saathi: \"Khilauna nahi Uncle! Yeh phephdon ki kasrat hai.\"",
+  "f": "Gehri saans se phephde poore khulte hain. Saans 3 se 5 second rokiye, phir dheere chhodiye.",
+  "f2": "Jaagte samay har ghante, ya jaisa doctor bataayein. Khaanste samay ghav par takiya dabaakar rakhiye."
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Operation ke baad yeh balls wala spirometer kyun? 🫁 | Dr Saathi ke OT Kisse #51 #shorts",
+  "description": "Uncle ne poocha: \"Operation ke baad yeh balls wala khilauna kyun?\" 🫁\nDr Saathi ne kaha: Khilauna nahi Uncle! Yeh spirometer hai — phephdon ki kasrat. 💚\n\nSach kya hai?\n✅ Gehri saans se phephde poore khulte hain aur saaf rehte hain\n✅ Saans 3 se 5 second rokiye, phir dheere chhodiye\n✅ Jaagte samay har ghante kijiye, ya jaisa aapke doctor bataayein\n✅ Khaanste samay ghav par takiya ya tauliya dabaakar rakhiye\nKitni baar aur kaise karna hai — apne doctor ya physiotherapist se poochhiye.\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #SurgeryTips #HealthHindi #Shorts",
+  "tags": [
+   "incentive spirometer",
+   "spirometer kaise use karein",
+   "operation ke baad saans ki exercise",
+   "breathing exercise after surgery",
+   "deep breathing after surgery",
+   "phephdon ki exercise",
+   "surgery ke baad khaansi",
+   "after surgery care hindi",
+   "surgery recovery tips",
+   "surgery myths hindi",
+   "anaesthesia hindi",
+   "surgery hindi",
+   "OT kisse",
+   "doctor cartoon",
+   "surgerysaathi",
+   "patient education",
+   "shorts"
+  ]
+ }
+}
