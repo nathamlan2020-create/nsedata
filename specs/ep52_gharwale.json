@@ -1,0 +1,62 @@
+{
+ "slug": "ep52_gharwale",
+ "num": 52,
+ "layout": "ot",
+ "patient": "dadi",
+ "topic": "OT mein ghar wale kyun nahi ja sakte?",
+ "category": "place",
+ "intro": ["GHAR WALE", "ANDAR KYUN NAHI?", "OT mein ghar wale kyun nahi ja sakte?"],
+ "q_vo": [["डॉक्टर मैडम...", 0.22], ["मेरा बेटा,", 0.06], ["अंदर साथ क्यों नहीं आ सकता?", 0.1]],
+ "a_vo": [["आपकी हिफ़ाज़त के लिए दादी!", 0.15], ["ओटी एकदम,", 0.06], ["साफ़ रखना है।", 0.1]],
+ "f_vo": [
+  ["सच क्या है?", 0.3],
+  ["ओटी की हवा,", 0.06],
+  ["जीवाणु-मुक्त रखी जाती है।", 0.2],
+  ["ज़्यादा लोग, बार-बार दरवाज़ा,", 0.06],
+  ["यानी ज़्यादा जीवाणु।", 0.2],
+  ["छोटे बच्चे के साथ अक्सर,", 0.06],
+  ["माँ-पापा नींद तक रुक सकते हैं।", 0.2],
+  ["ऑपरेशन के बाद टीम,", 0.06],
+  ["घरवालों को ख़बर देती है।", 0.1]
+ ],
+ "bullet_starts": [1, 3, 5, 7],
+ "switch_bullet": 2,
+ "q_bubble": ["Mera beta andar", "mere saath kyun", "nahi aa sakta?"],
+ "a_bubble": ["Aapki hifaazat ke liye", "Dadi! OT ekdam", "saaf rakhna hai"],
+ "bullets": [
+  "OT ki hawa jeevanu-mukt rakhte",
+  "Zyada log = zyada jeevanu",
+  "Bachcha: maa-papa neend tak saath",
+  "Baad mein team khabar degi"
+ ],
+ "cap": {
+  "q": "Dadi: \"Doctor Madam, mera beta andar saath kyun nahi aa sakta?\"",
+  "a": "Dr Saathi: \"Aapki hifaazat ke liye Dadi! OT ekdam saaf rakhna hai.\"",
+  "f": "OT ki hawa jeevanu-mukt rakhi jaati hai. Zyada log, baar-baar darwaza, yaani zyada jeevanu.",
+  "f2": "Chhote bachche ke saath aksar maa-papa neend tak ruk sakte hain. Operation ke baad team gharwalon ko khabar deti hai."
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "OT mein ghar wale andar kyun nahi ja sakte? 🚪 | Dr Saathi ke OT Kisse #52 #shorts",
+  "description": "Dadi ne poocha: \"Mera beta OT mein mere saath kyun nahi aa sakta?\" 🚪\nDr Saathi ne kaha: Aapki hifaazat ke liye Dadi! OT ekdam saaf rakhna hota hai. 💚\n\nSach kya hai?\n✅ OT ki hawa jeevanu-mukt rakhi jaati hai, taaki ghav mein infection na ho\n✅ Zyada log aur baar-baar darwaza khulne se hawa mein jeevanu badhte hain\n✅ Chhote bachche ke saath kai hospitals mein maa ya papa neend aane tak ruk sakte hain — anaesthesia doctor bataayenge\n✅ Operation ke baad team gharwalon ko khabar deti hai — phone on rakhiye, waiting area mein rahiye\nAapke hospital ka niyam kya hai — apne doctor se poochhiye.\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #SurgeryTips #HealthHindi #Shorts",
+  "tags": [
+   "OT mein ghar wale kyun nahi",
+   "operation theatre mein family",
+   "why family not allowed in operation theatre",
+   "operation theatre rules hindi",
+   "OT infection control",
+   "operation ke waqt ghar wale kahan rahein",
+   "bachche ka operation maa baap saath",
+   "operation theatre kaisa hota hai",
+   "surgery myths hindi",
+   "anaesthesia hindi",
+   "surgery hindi",
+   "OT kisse",
+   "doctor cartoon",
+   "surgerysaathi",
+   "patient education",
+   "shorts"
+  ]
+ }
+}
