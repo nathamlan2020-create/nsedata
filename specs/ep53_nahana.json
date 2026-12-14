@@ -1,0 +1,62 @@
+{
+ "slug": "ep53_nahana",
+ "num": 53,
+ "layout": "ot",
+ "patient": "uncle",
+ "topic": "Operation ke baad kab naha sakte hain",
+ "category": "post",
+ "intro": ["OPERATION BAAD", "KAB NAHAYEIN?", "Operation ke baad kab naha sakte hain"],
+ "q_vo": [["डॉक्टर मैडम...", 0.22], ["ऑपरेशन के बाद,", 0.06], ["क्या हफ़्तों तक नहाना मना है?", 0.1]],
+ "a_vo": [["नहीं अंकल!", 0.15], ["अक्सर दो दिन बाद,", 0.06], ["नहा सकते हैं।", 0.1]],
+ "f_vo": [
+  ["सच क्या है?", 0.3],
+  ["आमतौर पर अड़तालीस घंटे बाद,", 0.06],
+  ["शावर ले सकते हैं।", 0.2],
+  ["घाव पर सीधे,", 0.06],
+  ["साबुन या पाउडर नहीं।", 0.2],
+  ["साफ़ तौलिये से,", 0.06],
+  ["हल्के से थपथपाकर सुखाइए।", 0.2],
+  ["घाव को पानी में,", 0.06],
+  ["भिगोकर मत रखिए।", 0.1]
+ ],
+ "bullet_starts": [1, 3, 5, 7],
+ "switch_bullet": 2,
+ "q_bubble": ["Operation ke baad", "hafton tak nahana", "mana hai kya?"],
+ "a_bubble": ["Nahi Uncle! Aksar", "do din baad naha", "sakte hain"],
+ "bullets": [
+  "Aksar 48 ghante baad shower",
+  "Ghav par seedha sabun/powder nahi",
+  "Saaf towel se halke thapthapaiye",
+  "Ghav ko paani mein mat bhigoiye"
+ ],
+ "cap": {
+  "q": "Uncle: \"Doctor Madam, operation ke baad kya hafton tak nahana mana hai?\"",
+  "a": "Dr Saathi: \"Nahi Uncle! Aksar do din baad naha sakte hain.\"",
+  "f": "Aamtaur par 48 ghante baad shower le sakte hain. Ghav par seedhe sabun ya powder nahi.",
+  "f2": "Saaf towel se halke se thapthapa kar sukhaiye. Ghav ko paani mein bhigo kar mat rakhiye."
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Operation ke baad kab naha sakte hain? 🚿 | Dr Saathi ke OT Kisse #53 #shorts",
+  "description": "Uncle ne poocha: \"Operation ke baad kya hafton tak nahana mana hai?\" 🚿\nDr Saathi ne kaha: Nahi Uncle! Aksar do din baad naha sakte hain. 💚\n\nSach kya hai?\n✅ Aamtaur par 48 ghante baad shower le sakte hain — kuch operations mein zyada time lagta hai, apne doctor ki batayi timing maaniye\n✅ Ghav par seedha sabun, shower gel, lotion ya powder mat lagaiye\n✅ Nahane ke baad saaf towel se ghav ko halke se thapthapa kar sukhaiye\n✅ Tub ya baalti mein ghav ko bhigo kar mat rakhiye — shower ya mug se jaldi nahana behtar\nGhav laal, sujan, mawaad, badboo ya bukhaar ho — turant doctor ko dikhaiye.\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #SurgeryTips #HealthHindi #Shorts",
+  "tags": [
+   "operation ke baad kab naha sakte hain",
+   "operation ke baad nahana",
+   "when can i shower after surgery",
+   "bathing after surgery",
+   "taanke ke saath nahana",
+   "ghav ki dekhbhaal",
+   "surgical wound care hindi",
+   "operation ke baad kya karein",
+   "stitches par paani",
+   "surgery myths hindi",
+   "anaesthesia hindi",
+   "surgery hindi",
+   "OT kisse",
+   "doctor cartoon",
+   "surgerysaathi",
+   "shorts"
+  ]
+ }
+}

@@ -51,3 +51,4 @@
 2026-12-11 | 50 | Operation ke baad bukhaar: kab chinta karein | ep50_bukhaar + ep50_bukhaar_bn
 2026-12-12 | 51 | Operation ke baad saans ki exercise (spirometer) | ep51_spirometer + ep51_spirometer_bn
 2026-12-13 | 52 | OT mein ghar wale kyun nahi ja sakte? | ep52_gharwale + ep52_gharwale_bn
+2026-12-14 | 53 | Operation ke baad kab naha sakte hain | ep53_nahana + ep53_nahana_bn
