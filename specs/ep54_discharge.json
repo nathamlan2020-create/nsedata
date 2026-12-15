@@ -1,0 +1,62 @@
+{
+ "slug": "ep54_discharge",
+ "num": 54,
+ "layout": "ot",
+ "patient": "uncle",
+ "topic": "Discharge ke baad kya dhyan rakhein",
+ "category": "post",
+ "intro": ["DISCHARGE BAAD", "KYA DHYAN?", "Discharge ke baad kya dhyan rakhein"],
+ "q_vo": [["डॉक्टर मैडम...", 0.22], ["छुट्टी मिल गई!", 0.06], ["खुद स्कूटर चलाकर घर जाऊँ?", 0.1]],
+ "a_vo": [["नहीं अंकल!", 0.15], ["चौबीस घंटे,", 0.06], ["आराम और साथ चाहिए।", 0.1]],
+ "f_vo": [
+  ["सच क्या है?", 0.3],
+  ["चौबीस घंटे तक,", 0.06],
+  ["कोई बड़ा साथ रहे।", 0.2],
+  ["चौबीस घंटे,", 0.06],
+  ["गाड़ी मत चलाइए।", 0.2],
+  ["शराब नहीं,", 0.06],
+  ["ज़रूरी कागज़ पर साइन नहीं।", 0.2],
+  ["डिस्चार्ज की पर्ची,", 0.06],
+  ["घरवालों के साथ पढ़िए।", 0.1]
+ ],
+ "bullet_starts": [1, 3, 5, 7],
+ "switch_bullet": 2,
+ "q_bubble": ["Chhutti mil gayi!", "Khud scooter chala", "ke ghar jaaun?"],
+ "a_bubble": ["Nahi Uncle! 24 ghante", "aaram aur kisi ka", "saath chahiye"],
+ "bullets": [
+  "24 ghante koi bada saath rahe",
+  "24 ghante gaadi/scooter nahi",
+  "Sharab nahi, zaroori sign nahi",
+  "Discharge parchi milkar padhiye"
+ ],
+ "cap": {
+  "q": "Uncle: \"Doctor Madam, chhutti mil gayi! Khud scooter chala kar ghar jaaun?\"",
+  "a": "Dr Saathi: \"Nahi Uncle! 24 ghante aaram aur kisi ka saath chahiye.\"",
+  "f": "24 ghante tak koi bada saath rahe. 24 ghante gaadi mat chalaiye.",
+  "f2": "Sharab nahi, zaroori kagaz par sign nahi. Discharge ki parchi gharwalon ke saath padhiye."
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Discharge ke baad khud gaadi chala sakte hain? 🏠 | Dr Saathi ke OT Kisse #54 #shorts",
+  "description": "Uncle ne poocha: \"Chhutti mil gayi! Khud scooter chala kar ghar jaaun?\" 🏠\nDr Saathi ne kaha: Nahi Uncle! 24 ghante aaram aur kisi ka saath chahiye. 💚\n\nSach kya hai?\n✅ Anaesthesia ke baad pehle 24 ghante koi bada (adult) aapke saath rahe\n✅ 24 ghante car, scooter ya cycle mat chalaiye — ghar car ya taxi se, kisi ke saath jaaiye\n✅ 24 ghante sharab nahi, koi zaroori faisla ya kagaz par sign nahi\n✅ Discharge ki parchi gharwalon ke saath padhiye — dawa apne doctor ki batayi timing par hi\nKoi bhi pareshani ya chinta ho — turant doctor ya hospital ko phone kijiye.\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #SurgeryTips #HealthHindi #Shorts",
+  "tags": [
+   "discharge ke baad kya dhyan rakhein",
+   "operation ke baad ghar jaana",
+   "anaesthesia ke baad gaadi chalana",
+   "driving after anaesthesia",
+   "after general anaesthesia 24 hours",
+   "day care surgery discharge",
+   "discharge instructions hindi",
+   "operation ke baad kya karein",
+   "anaesthesia ke baad sharab",
+   "surgery myths hindi",
+   "anaesthesia hindi",
+   "surgery hindi",
+   "OT kisse",
+   "doctor cartoon",
+   "surgerysaathi",
+   "shorts"
+  ]
+ }
+}
