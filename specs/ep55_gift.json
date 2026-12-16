@@ -1,0 +1,62 @@
+{
+ "slug": "ep55_gift",
+ "num": 55,
+ "layout": "ot",
+ "patient": "dadi",
+ "topic": "Doctor ko gift dena zaroori?",
+ "category": "doctor",
+ "intro": ["DOCTOR KO GIFT", "ZAROORI?", "Gift nahi diya to ilaaj kam?"],
+ "q_vo": [["डॉक्टर मैडम...", 0.22], ["आपके लिए मिठाई लाई हूँ।", 0.06], ["इसके बिना अच्छा इलाज नहीं?", 0.1]],
+ "a_vo": [["अरे दादी!", 0.15], ["इलाज सबको,", 0.06], ["एक जैसा मिलता है।", 0.1]],
+ "f_vo": [
+  ["सच क्या है?", 0.3],
+  ["गिफ्ट ज़रूरी नहीं,", 0.06],
+  ["बिल्कुल नहीं।", 0.2],
+  ["इलाज गिफ्ट से,", 0.06],
+  ["नहीं बदलता।", 0.2],
+  ["पैसा सिर्फ़ बिल,", 0.06],
+  ["और रसीद के साथ।", 0.2],
+  ["सबसे अच्छा गिफ्ट,", 0.06],
+  ["सलाह मानिए, फॉलो-अप आइए।", 0.1]
+ ],
+ "bullet_starts": [1, 3, 5, 7],
+ "switch_bullet": 2,
+ "q_bubble": ["Aapke liye mithai", "laayi hoon. Iske bina", "achha ilaaj nahi?"],
+ "a_bubble": ["Arre Dadi! Ilaaj", "sabko ek jaisa", "milta hai"],
+ "bullets": [
+  "Gift zaroori nahi, bilkul nahi",
+  "Ilaaj gift se nahi badalta",
+  "Paisa sirf bill/raseed ke saath",
+  "Best gift: salah aur follow-up"
+ ],
+ "cap": {
+  "q": "Dadi: \"Doctor Madam, aapke liye mithai laayi hoon. Iske bina achha ilaaj nahi?\"",
+  "a": "Dr Saathi: \"Arre Dadi! Ilaaj sabko ek jaisa milta hai.\"",
+  "f": "Gift zaroori nahi, bilkul nahi. Ilaaj gift se nahi badalta.",
+  "f2": "Paisa sirf bill aur raseed ke saath. Sabse achha gift: salah maaniye, follow-up aaiye."
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Doctor ko gift na diya to ilaaj kam milega? 🎁 | Dr Saathi ke OT Kisse #55 #shorts",
+  "description": "Dadi ne poocha: \"Aapke liye mithai laayi hoon. Iske bina achha ilaaj nahi milega?\" 🎁\nDr Saathi ne kaha: Arre Dadi! Ilaaj sabko ek jaisa milta hai. 💚\n\nSach kya hai?\n✅ Doctor ko gift dena bilkul zaroori nahi — achhe doctor gift nahi maangte\n✅ Ilaaj gift dekh kar nahi badalta — sabko ek jaisi dekhbhaal\n✅ Paisa sirf hospital ke bill aur raseed ke saath dijiye\n✅ Sabse achha gift: doctor ki salah maaniye aur follow-up par aaiye\nKoi shaq ho to hospital ke billing ya patient help desk se poochhiye.\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #SurgeryTips #HealthHindi #Shorts",
+  "tags": [
+   "doctor ko gift dena chahiye",
+   "doctor ko gift zaroori",
+   "operation se pehle doctor ko kya dein",
+   "gift to doctor",
+   "should I give gift to surgeon",
+   "patient rights hindi",
+   "hospital bill raseed",
+   "operation ke baad follow up",
+   "doctor patient rishta",
+   "surgery myths hindi",
+   "anaesthesia hindi",
+   "surgery hindi",
+   "OT kisse",
+   "doctor cartoon",
+   "surgerysaathi",
+   "shorts"
+  ]
+ }
+}
