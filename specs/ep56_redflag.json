@@ -1,0 +1,63 @@
+{
+ "slug": "ep56_redflag",
+ "num": 56,
+ "layout": "ot",
+ "patient": "dadi",
+ "topic": "Discharge ke baad kab turant doctor ke paas jaayein",
+ "category": "post",
+ "intro": ["GHAR PAHUNCH KAR", "KAB DOCTOR?", "Discharge ke baad ye nishaan dekhiye"],
+ "q_vo": [["डॉक्टर मैडम...", 0.22], ["घर जाकर कोई दिक्कत हो,", 0.06], ["तो अगली बार ही बताऊँ?", 0.1]],
+ "a_vo": [["नहीं दादी!", 0.15], ["ये निशान दिखें,", 0.06], ["तो तुरंत दिखाइए।", 0.1]],
+ "f_vo": [
+  ["सच क्या है?", 0.3],
+  ["साँस फूले, सीने में दर्द,", 0.06],
+  ["तुरंत इमरजेंसी जाइए।", 0.2],
+  ["पैर में दर्द, सूजन,", 0.06],
+  ["तुरंत डॉक्टर को दिखाइए।", 0.2],
+  ["घाव लाल, गरम, या पस,", 0.06],
+  ["तुरंत डॉक्टर को बताइए।", 0.2],
+  ["बुखार या तबियत खराब,", 0.06],
+  ["डॉक्टर से बात कीजिए।", 0.1]
+ ],
+ "bullet_starts": [1, 3, 5, 7],
+ "switch_bullet": 2,
+ "q_bubble": ["Ghar jaakar dikkat ho,", "to agli baar hi", "bataaun?"],
+ "a_bubble": ["Nahi Dadi! Ye nishaan", "dikhein to turant", "dikhaiye"],
+ "bullets": [
+  "Saans phoole/seena dard: emergency",
+  "Pair dard/sujan: turant doctor",
+  "Ghav laal, garam ya pus: turant",
+  "Bukhaar/tabiyat kharab: doctor se"
+ ],
+ "cap": {
+  "q": "Dadi: \"Doctor Madam, ghar jaakar koi dikkat ho, to agli baar hi bataaun?\"",
+  "a": "Dr Saathi: \"Nahi Dadi! Ye nishaan dikhein, to turant dikhaiye.\"",
+  "f": "Saans phoole, seene mein dard: turant emergency jaiye. Pair mein dard, sujan: turant doctor ko dikhaiye.",
+  "f2": "Ghav laal, garam ya pus: turant doctor ko bataiye. Bukhaar ya tabiyat kharab: doctor se baat kijiye."
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Discharge ke baad ye 4 nishaan dikhein to turant doctor! 🚨 | Dr Saathi ke OT Kisse #56 #shorts",
+  "description": "Dadi ne poocha: \"Ghar jaakar koi dikkat ho, to agli baar hi bataaun?\" 🏠\nDr Saathi ne kaha: Nahi Dadi! Ye nishaan dikhein, to turant dikhaiye. 💚\n\nSach kya hai?\n✅ Achanak saans phoole ya seene mein dard ho — turant emergency jaiye\n✅ Pair mein dard, sujan ya pair garam lage — turant doctor ko dikhaiye\n✅ Ghav laal, garam, sooja hua ho ya pus nikle — turant doctor ko bataiye\n✅ Bukhaar ho ya tabiyat kharab lage — doctor se baat kijiye\nDischarge ki parchi par likha hospital ka number sambhaal kar rakhiye.\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #SurgeryTips #HealthHindi #Shorts",
+  "tags": [
+   "discharge ke baad kab doctor ke paas jaayein",
+   "operation ke baad khatre ke lakshan",
+   "operation ke baad saans phoolna",
+   "operation ke baad pair mein sujan",
+   "ghav mein infection ke lakshan",
+   "operation ke baad bukhaar",
+   "warning signs after surgery",
+   "when to call doctor after surgery",
+   "post operative care hindi",
+   "discharge tips hindi",
+   "surgery myths hindi",
+   "anaesthesia hindi",
+   "surgery hindi",
+   "OT kisse",
+   "doctor cartoon",
+   "surgerysaathi",
+   "shorts"
+  ]
+ }
+}
