@@ -1,0 +1,63 @@
+{
+ "slug": "ep57_csection",
+ "num": 57,
+ "layout": "ot",
+ "patient": "didi",
+ "topic": "C-section se pehle ki taiyaari",
+ "category": "surgery",
+ "intro": ["C-SECTION SE", "PEHLE KYA?", "Didi ki taiyaari: 4 zaroori baatein"],
+ "q_vo": [["डॉक्टर मैडम...", 0.22], ["सी-सेक्शन से पहले,", 0.06], ["क्या तैयारी करूँ?", 0.1]],
+ "a_vo": [["घबराइए मत दीदी!", 0.15], ["बस चार बातें,", 0.06], ["याद रखिए।", 0.1]],
+ "f_vo": [
+  ["सच क्या है?", 0.3],
+  ["पहले खून की जाँच होगी,", 0.06],
+  ["खून की कमी देखने को।", 0.2],
+  ["खाना-पीना कब बंद करें,", 0.06],
+  ["डॉक्टर बताएँगे, वही मानिए।", 0.2],
+  ["ज़्यादातर स्पाइनल में,", 0.06],
+  ["आप जागती रहेंगी, बच्चा देखेंगी।", 0.2],
+  ["अपनी सारी दवाइयाँ,", 0.06],
+  ["डॉक्टर को ज़रूर बताइए।", 0.1]
+ ],
+ "bullet_starts": [1, 3, 5, 7],
+ "switch_bullet": 2,
+ "q_bubble": ["C-section se pehle", "kya taiyaari", "karun?"],
+ "a_bubble": ["Ghabraiye mat Didi!", "Bas 4 baatein", "yaad rakhiye"],
+ "bullets": [
+  "Pehle khoon ki jaanch (anaemia)",
+  "Khaana kab band: doctor batayenge",
+  "Spinal mein jaagti, baby dekhengi",
+  "Saari dawaiyaan doctor ko bataiye"
+ ],
+ "cap": {
+  "q": "Didi: \"Doctor Madam, C-section se pehle kya taiyaari karun?\"",
+  "a": "Dr Saathi: \"Ghabraiye mat Didi! Bas chaar baatein yaad rakhiye.\"",
+  "f": "Pehle khoon ki jaanch hogi, khoon ki kami dekhne ko. Khaana-peena kab band karein, doctor batayenge, wahi maaniye.",
+  "f2": "Zyaadatar spinal mein aap jaagti rahengi, baby dekhengi. Apni saari dawaiyaan doctor ko zaroor bataiye."
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "C-section se pehle ye 4 taiyaari zaroori! 🤰 | Dr Saathi ke OT Kisse #57 #shorts",
+  "description": "Didi ne poocha: \"C-section se pehle kya taiyaari karun?\" 🤰\nDr Saathi ne kaha: Ghabraiye mat Didi! Bas chaar baatein yaad rakhiye. 💚\n\nSach kya hai?\n✅ Pehle khoon ki jaanch hoti hai — khoon ki kami (anaemia) dekhne ke liye\n✅ Khaana-peena kab band karna hai, doctor ya nurse batayenge — wahi timing maaniye\n✅ Zyaadatar C-section spinal/epidural mein hota hai — aap jaagti rehti hain aur baby ko turant dekh sakti hain\n✅ Apni saari dawaiyaan aur allergy doctor ko bataiye — koi dawa khud band mat kijiye, doctor se poochhiye\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #CSection #HealthHindi #Shorts",
+  "tags": [
+   "c section se pehle kya karein",
+   "c section ki taiyaari",
+   "caesarean se pehle taiyaari",
+   "c section mein behosh karte hain",
+   "c section spinal anaesthesia",
+   "operation se pehle khaali pet",
+   "pregnancy hindi",
+   "c section tips hindi",
+   "preparing for c section",
+   "caesarean section preparation",
+   "spinal anaesthesia hindi",
+   "surgery myths hindi",
+   "anaesthesia hindi",
+   "OT kisse",
+   "doctor cartoon",
+   "surgerysaathi",
+   "shorts"
+  ]
+ }
+}
