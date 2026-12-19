@@ -1,0 +1,133 @@
+{
+ "slug": "ep58_puranidawa",
+ "num": 58,
+ "layout": "ot",
+ "patient": "uncle",
+ "topic": "Purani dawa wala doctor behtar?",
+ "category": "doctor",
+ "intro": [
+  "PURANI DAWA",
+  "HI BEHTAR?",
+  "Uncle ka sawaal: purana vs naya"
+ ],
+ "q_vo": [
+  [
+   "डॉक्टर मैडम...",
+   0.22
+  ],
+  [
+   "पुराने डॉक्टर की पुरानी दवा,",
+   0.06
+  ],
+  [
+   "वही बेहतर थी ना?",
+   0.1
+  ]
+ ],
+ "a_vo": [
+  [
+   "अनुभव अच्छा है अंकल,",
+   0.06
+  ],
+  [
+   "पर नया ज्ञान भी ज़रूरी!",
+   0.1
+  ]
+ ],
+ "f_vo": [
+  [
+   "सच क्या है?",
+   0.3
+  ],
+  [
+   "पिछले पचास सालों में,",
+   0.06
+  ],
+  [
+   "एनेस्थीसिया का खतरा,",
+   0.06
+  ],
+  [
+   "करीब दस गुना घटा है।",
+   0.2
+  ],
+  [
+   "अब ऑक्सीजन, साँस, बीपी,",
+   0.06
+  ],
+  [
+   "लगातार मॉनिटर पर दिखते हैं।",
+   0.2
+  ],
+  [
+   "गाइडलाइन नई रिसर्च से,",
+   0.06
+  ],
+  [
+   "बार-बार जाँची जाती हैं।",
+   0.2
+  ],
+  [
+   "जो डॉक्टर सीखते रहें,",
+   0.06
+  ],
+  [
+   "वही सबसे अच्छे!",
+   0.1
+  ]
+ ],
+ "bullet_starts": [
+  1,
+  4,
+  6,
+  8
+ ],
+ "switch_bullet": 2,
+ "q_bubble": [
+  "Purane doctor ki",
+  "purani dawa hi",
+  "behtar thi na?"
+ ],
+ "a_bubble": [
+  "Anubhav achha Uncle,",
+  "par naya gyaan",
+  "bhi zaroori!"
+ ],
+ "bullets": [
+  "50 saal mein khatra 10 guna kam",
+  "Oxygen, saans, BP: lagataar nazar",
+  "Guidelines baar-baar jaanchi jaati",
+  "Seekhte rahne wale doctor best"
+ ],
+ "cap": {
+  "q": "Uncle: \"Doctor Madam, purane doctor ki purani dawa, wahi behtar thi na?\"",
+  "a": "Dr Saathi: \"Anubhav achha hai Uncle, par naya gyaan bhi zaroori!\"",
+  "f": "Pichhle 50 saalon mein anaesthesia ka khatra kareeb das guna ghata. Ab oxygen, saans, BP lagataar monitor par.",
+  "f2": "Guidelines nayi research se baar-baar jaanchi jaati hain. Jo doctor seekhte rahein, wahi sabse achhe!"
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Purani dawa wala doctor hi behtar? 👴 | Dr Saathi ke OT Kisse #58 #shorts",
+  "description": "Uncle ne poocha: \"Purane doctor ki purani dawa, wahi behtar thi na?\" 👴\nDr Saathi ne kaha: Anubhav achha hai Uncle, par naya gyaan bhi zaroori! 💚\n\nSach kya hai?\n✅ Pichhle 50 saalon mein sirf anaesthesia se jude khatre kareeb 10 guna kam hue hain (badi international study)\n✅ Aaj har anaesthesia mein oxygen, saans, BP aur dil ki dhadkan lagataar monitor par dekhi jaati hai\n✅ Medical guidelines nayi research aane par baar-baar jaanchi aur update ki jaati hain\n✅ Doctor purana ho ya naya — jo naya seekhta rahe, wahi behtar. Apne sawaal doctor se khul ke poochhiye\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #Anaesthesia #HealthHindi #Shorts",
+  "tags": [
+   "purana doctor ya naya doctor",
+   "purani dawa behtar hai kya",
+   "anaesthesia safe hai kya",
+   "anaesthesia ab kitna safe",
+   "operation ka darr",
+   "behoshi ki dawa safe hai",
+   "anaesthesia hindi",
+   "modern anaesthesia safety",
+   "is anaesthesia safe today",
+   "anaesthesia monitoring",
+   "surgery myths hindi",
+   "doctor myths hindi",
+   "health hindi",
+   "OT kisse",
+   "doctor cartoon",
+   "surgerysaathi",
+   "shorts"
+  ]
+ }
+}

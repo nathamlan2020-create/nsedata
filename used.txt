@@ -56,3 +56,4 @@
 2026-12-16 | 55 | Doctor ko gift dena zaroori? | ep55_gift + ep55_gift_bn
 2026-12-17 | 56 | Discharge ke baad kab turant doctor ke paas jaayein | ep56_redflag + ep56_redflag_bn
 2026-12-18 | 57 | C-section se pehle ki taiyaari | ep57_csection + ep57_csection_bn
+2026-12-19 | 58 | Purani dawa wala doctor behtar? | ep58_puranidawa + ep58_puranidawa_bn
