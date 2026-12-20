@@ -1,0 +1,63 @@
+{
+ "slug": "ep59_pehladin",
+ "num": 59,
+ "layout": "ot",
+ "patient": "didi",
+ "topic": "C-section ke baad pehla din",
+ "category": "surgery",
+ "intro": ["C-SECTION KE", "BAAD PEHLA DIN", "Didi ka sawaal: hilna-khaana mana?"],
+ "q_vo": [["डॉक्टर मैडम...", 0.22], ["सिज़ेरियन के पहले दिन,", 0.06], ["हिलना और खाना मना है ना?", 0.1]],
+ "a_vo": [["नहीं दीदी!", 0.12], ["दर्द की दवा मिलेगी,", 0.06], ["और जल्दी उठना अच्छा है!", 0.1]],
+ "f_vo": [
+  ["सच क्या है?", 0.3],
+  ["भूख-प्यास लगे तो,", 0.06],
+  ["नर्स से पूछकर खा-पी सकती हैं।", 0.2],
+  ["जल्दी उठकर थोड़ा चलना,", 0.06],
+  ["खून के थक्के से बचाता है।", 0.2],
+  ["पेशाब की नली,", 0.06],
+  ["कम से कम बारह घंटे रहती है।", 0.2],
+  ["बच्चे को पास रखिए,", 0.06],
+  ["दूध पिलाना शुरू कीजिए!", 0.1]
+ ],
+ "bullet_starts": [1, 3, 5, 7],
+ "switch_bullet": 2,
+ "q_bubble": ["Pehle din hilna", "aur khaana", "mana hai na?"],
+ "a_bubble": ["Nahi Didi!", "Dard ki dawa milegi,", "jaldi uthna achha!"],
+ "bullets": [
+  "Bhookh lage: poochh ke khaayein",
+  "Jaldi chalna: clot se bachav",
+  "Peshab nali: kam se kam 12 ghante",
+  "Baby paas, doodh pilana shuru"
+ ],
+ "cap": {
+  "q": "Didi: \"Doctor Madam, C-section ke pehle din hilna aur khaana mana hai na?\"",
+  "a": "Dr Saathi: \"Nahi Didi! Dard ki dawa milegi, aur jaldi uthna achha hai!\"",
+  "f": "Bhookh-pyaas lage toh nurse se poochh kar kha-pee sakti hain. Jaldi uthkar thoda chalna khoon ke thakke se bachata hai.",
+  "f2": "Peshab ki nali kam se kam 12 ghante rehti hai. Bachche ko paas rakhiye, doodh pilana shuru kijiye!"
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "C-section ke baad pehle din kya hota hai? 🤱 | Dr Saathi ke OT Kisse #59 #shorts",
+  "description": "Didi ne poocha: \"C-section ke pehle din hilna aur khaana mana hai na?\" 🤱\nDr Saathi ne kaha: Nahi Didi! Dard ki dawa milegi, aur jaldi uthna achha hai! 💚\n\nSach kya hai?\n✅ Aam taur par bhookh-pyaas lagte hi kha-pee sakti hain — par pehle nurse/doctor se poochh lijiye\n✅ Jitni jaldi ho sake bistar se uthkar thoda chalna — isse khoon ke thakke (clot) ka khatra kam hota hai\n✅ Peshab ki nali (catheter) kam se kam 12 ghante lagi rehti hai — yeh normal hai\n✅ Bachcha aapke paas rahega — skin-to-skin aur doodh pilana pehle din se shuru kar sakti hain\nTez dard, zyada khoon, saans phoolna ya pair mein sujan ho toh turant doctor ko bataiye.\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #CSection #HealthHindi #Shorts",
+  "tags": [
+   "c section ke baad pehla din",
+   "c section ke baad kya karein",
+   "sizerian ke baad khana kab",
+   "c section ke baad kab chalein",
+   "c section recovery hindi",
+   "catheter kab nikalta hai",
+   "c section ke baad doodh pilana",
+   "pregnancy hindi",
+   "caesarean recovery first day",
+   "c section recovery tips",
+   "after c section care",
+   "spinal anaesthesia hindi",
+   "surgery myths hindi",
+   "health hindi",
+   "OT kisse",
+   "surgerysaathi",
+   "shorts"
+  ]
+ }
+}
