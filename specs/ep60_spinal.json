@@ -1,0 +1,63 @@
+{
+ "slug": "ep60_spinal",
+ "num": 60,
+ "layout": "ot",
+ "patient": "didi",
+ "topic": "C-section ke baad spinal: kya mehsoos hoga",
+ "category": "surgery",
+ "intro": ["C-SECTION MEIN", "SPINAL: KAISA?", "Didi ka sawaal: dard hoga kya?"],
+ "q_vo": [["डॉक्टर मैडम...", 0.22], ["स्पाइनल से सिज़ेरियन में,", 0.06], ["कटते हुए दर्द होगा क्या?", 0.1]],
+ "a_vo": [["नहीं दीदी!", 0.12], ["आप जागी रहेंगी,", 0.06], ["बच्चे को भी देखेंगी!", 0.1]],
+ "f_vo": [
+  ["सच क्या है?", 0.3],
+  ["पेट में खिंचाव या दबाव,", 0.06],
+  ["लग सकता है, दर्द नहीं।", 0.2],
+  ["पैर भारी, गरम, सुन्न लगेंगे,", 0.06],
+  ["यह नॉर्मल है।", 0.2],
+  ["कंपकंपी हो या जी मिचलाए,", 0.06],
+  ["तो डॉक्टर को बताइए।", 0.2],
+  ["लगभग दो घंटे में,", 0.06],
+  ["पैर फिर हिलने लगते हैं!", 0.1]
+ ],
+ "bullet_starts": [1, 3, 5, 7],
+ "switch_bullet": 2,
+ "q_bubble": ["Spinal mein C-section,", "kat-te hue dard", "hoga kya?"],
+ "a_bubble": ["Nahi Didi!", "Aap jaagi rahengi,", "baby ko bhi dekhengi!"],
+ "bullets": [
+  "Kheenchav/dabaav: haan, dard nahi",
+  "Pair bhaari, garam, sunn: normal",
+  "Kaanpna, ji machlaye: bata dijiye",
+  "Lagbhag 2 ghante: pair hilenge"
+ ],
+ "cap": {
+  "q": "Didi: \"Doctor Madam, spinal se C-section mein katte hue dard hoga kya?\"",
+  "a": "Dr Saathi: \"Nahi Didi! Aap jaagi rahengi, bachche ko bhi dekhengi!\"",
+  "f": "Pet mein kheenchav ya dabaav lag sakta hai, dard nahi. Pair bhaari, garam, sunn lagenge, yeh normal hai.",
+  "f2": "Kanpkanpi ho ya ji machlaye toh doctor ko bataiye. Lagbhag 2 ghante mein pair phir hilne lagte hain!"
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Spinal se C-section mein kya mehsoos hota hai? 🤰 | Dr Saathi ke OT Kisse #60 #shorts",
+  "description": "Didi ne poocha: \"Spinal se C-section mein katte hue dard hoga kya?\" 🤰\nDr Saathi ne kaha: Nahi Didi! Aap jaagi rahengi, bachche ko bhi dekhengi! 💚\n\nSach kya hai?\n✅ Operation ke dauraan pet mein kheenchav ya dabaav (pulling/pressure) lag sakta hai — dard nahi hona chahiye\n✅ Pair bhaari, garam aur sunn lagte hain — iska matlab spinal kaam kar raha hai\n✅ Kanpkanpi (shivering) ya ji machlana ho sakta hai — anaesthesia doctor ko bataiye, woh madad karenge\n✅ Lagbhag 2 ghante ke andar pair phir se hilne lagte hain\nOperation ke beech dard mehsoos ho toh turant anaesthesia doctor ko bataiye.\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #CSection #HealthHindi #Shorts",
+  "tags": [
+   "spinal anaesthesia c section",
+   "c section mein dard hota hai kya",
+   "sizerian mein kya mehsoos hota hai",
+   "spinal ke baad pair kab hilenge",
+   "c section spinal hindi",
+   "c section ke dauraan kya hota hai",
+   "spinal anaesthesia hindi",
+   "pregnancy hindi",
+   "caesarean spinal what to expect",
+   "c section awake",
+   "spinal shivering",
+   "c section tips",
+   "surgery myths hindi",
+   "health hindi",
+   "OT kisse",
+   "surgerysaathi",
+   "shorts"
+  ]
+ }
+}
