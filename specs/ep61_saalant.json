@@ -1,0 +1,62 @@
+{
+ "slug": "ep61_saalant",
+ "num": 61,
+ "layout": "ot",
+ "patient": "dadi",
+ "topic": "Saal ke aakhir mein operation mat karo?",
+ "category": "time",
+ "intro": ["SAAL KE AAKHIR", "MEIN OPERATION?", "Dadi ka sawaal: naye saal ke baad?"],
+ "q_vo": [["डॉक्टर मैडम...", 0.22], ["साल के आख़िर में,", 0.06], ["ऑपरेशन नहीं करवाना चाहिए?", 0.1]],
+ "a_vo": [["दादी,", 0.08], ["कैलेंडर नहीं,", 0.06], ["सेहत देखिए!", 0.1]],
+ "f_vo": [
+  ["सच क्या है?", 0.3],
+  ["इमरजेंसी ऑपरेशन में,", 0.06],
+  ["देर मत कीजिए।", 0.2],
+  ["प्लान्ड ऑपरेशन टालना हो,", 0.06],
+  ["तो पहले डॉक्टर से पूछिए।", 0.2],
+  ["अस्पताल घर से ठंडा हो सकता है,", 0.06],
+  ["गरम कपड़े, चप्पल साथ लाइए।", 0.2],
+  ["ठंड लगे तो,", 0.06],
+  ["नर्स को तुरंत बताइए।", 0.1]
+ ],
+ "bullet_starts": [1, 3, 5, 7],
+ "switch_bullet": 2,
+ "q_bubble": ["Saal ke aakhir mein", "operation nahi", "karwana chahiye?"],
+ "a_bubble": ["Dadi,", "calendar nahi,", "sehat dekhiye!"],
+ "bullets": [
+  "Emergency: der mat kijiye",
+  "Taalna ho? Doctor se poochhiye",
+  "Garam kapde, chappal saath laaiye",
+  "Thand lage? Nurse ko bataiye"
+ ],
+ "cap": {
+  "q": "Dadi: \"Doctor Madam, saal ke aakhir mein operation nahi karwana chahiye?\"",
+  "a": "Dr Saathi: \"Dadi, calendar nahi, sehat dekhiye!\"",
+  "f": "Emergency operation mein der mat kijiye. Planned operation taalna ho, toh pehle doctor se poochhiye.",
+  "f2": "Hospital ghar se thanda ho sakta hai, garam kapde, chappal saath laaiye. Thand lage toh nurse ko turant bataiye."
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Saal ke aakhir mein operation nahi karwana chahiye? 🗓️ | Dr Saathi ke OT Kisse #61 #shorts",
+  "description": "Dadi ne poocha: \"Saal ke aakhir mein operation nahi karwana chahiye?\" 🗓️\nDr Saathi ne kaha: Dadi, calendar nahi, sehat dekhiye! 💚\n\nSach kya hai?\n✅ Emergency operation (jaise appendix) mein der mat kijiye — der se haalat bigad sakti hai\n✅ Planned operation naye saal tak taalna ho toh pehle apne doctor se poochhiye\n✅ Hospital ghar se thanda ho sakta hai — garam kapde, shawl/sweater aur chappal saath laaiye\n✅ Operation se pehle garam rehna complications kam karta hai — thand lage toh nurse ko turant bataiye\nTez pet dard, bukhaar ya ulti ho toh turant doctor ko dikhaiye.\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #SurgeryTips #HealthHindi #Shorts",
+  "tags": [
+   "saal ke aakhir mein operation",
+   "december mein operation",
+   "sardi mein operation karwana chahiye",
+   "thand mein operation safe hai",
+   "naye saal ke baad operation",
+   "operation kab karwayein",
+   "operation ki date kaise tay karein",
+   "winter surgery tips",
+   "hospital mein thand",
+   "operation se pehle kya laayein",
+   "emergency operation der",
+   "surgery myths hindi",
+   "health hindi",
+   "OT kisse",
+   "surgerysaathi",
+   "shorts"
+  ]
+ }
+}
