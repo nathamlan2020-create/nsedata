@@ -1,0 +1,63 @@
+{
+ "slug": "ep62_epidural",
+ "num": 62,
+ "layout": "ot",
+ "patient": "didi",
+ "topic": "Normal delivery mein epidural kya hai",
+ "category": "surgery",
+ "intro": ["EPIDURAL SE", "KAMAR DARD?", "Didi ka sawaal: normal delivery mein"],
+ "q_vo": [["डॉक्टर मैडम...", 0.22], ["नॉर्मल डिलीवरी में एपिड्यूरल,", 0.06], ["कमर दर्द तो नहीं देगा?", 0.1]],
+ "a_vo": [["दीदी,", 0.08], ["ये दर्द की राहत है,", 0.06], ["आप जागती रहेंगी!", 0.1]],
+ "f_vo": [
+  ["सच क्या है?", 0.3],
+  ["एपिड्यूरल सिर्फ़ एनेस्थीसिया डॉक्टर,", 0.06],
+  ["कमर में लगाते हैं।", 0.2],
+  ["दर्द कम होता है,", 0.06],
+  ["पर आप जागती रहती हैं।", 0.2],
+  ["बच्चे पर बहुत कम असर,", 0.06],
+  ["दूध पिलाने में दिक्कत नहीं।", 0.2],
+  ["लंबा कमर दर्द नहीं होता।", 0.2],
+  ["बाकी, अपने डॉक्टर से पूछिए।", 0.1]
+ ],
+ "bullet_starts": [1, 3, 5, 7],
+ "switch_bullet": 2,
+ "q_bubble": ["Normal delivery mein", "epidural se kamar", "dard toh nahi hoga?"],
+ "a_bubble": ["Didi, ye dard ki", "raahat hai, aap", "jaagti rahengi!"],
+ "bullets": [
+  "Sirf anaesthesia doctor lagate",
+  "Dard kam, aap jaagti rehti hain",
+  "Baby par bahut kam asar",
+  "Lamba kamar dard nahi hota"
+ ],
+ "cap": {
+  "q": "Didi: \"Doctor Madam, normal delivery mein epidural, kamar dard toh nahi dega?\"",
+  "a": "Dr Saathi: \"Didi, ye dard ki raahat hai, aap jaagti rahengi!\"",
+  "f": "Epidural sirf anaesthesia doctor kamar mein lagate hain. Dard kam hota hai, par aap jaagti rehti hain.",
+  "f2": "Bachche par bahut kam asar, doodh pilane mein dikkat nahi. Lamba kamar dard nahi hota. Baaki, apne doctor se poochhiye."
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Normal delivery mein epidural se kamar dard hota hai? 🤰 | Dr Saathi ke OT Kisse #62 #shorts",
+  "description": "Didi ne poocha: \"Normal delivery mein epidural, kamar dard toh nahi dega?\" 🤰\nDr Saathi ne kaha: Didi, ye dard ki raahat hai, aap jaagti rahengi! 💚\n\nSach kya hai?\n✅ Epidural sirf anaesthesia doctor lagate hain — kamar mein ek patli tube se dard ki raahat\n✅ Labour ka dard kam hota hai, par aap jaagti rehti hain aur sab mehsoos/samajh sakti hain\n✅ Bachche par bahut kam asar hota hai, aur doodh pilana mushkil nahi hota\n✅ Kamar ek-do din thodi dukh sakti hai, par epidural se lamba kamar dard nahi hota\nEpidural aapke liye theek hai ya nahi — pregnancy mein hi apne doctor se poochhiye.\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #PregnancyTips #HealthHindi #Shorts",
+  "tags": [
+   "epidural kya hai",
+   "normal delivery mein epidural",
+   "painless delivery",
+   "epidural se kamar dard",
+   "epidural side effects hindi",
+   "labour pain relief",
+   "painless normal delivery kaise hoti hai",
+   "epidural baby par asar",
+   "epidural safe hai",
+   "pregnancy tips hindi",
+   "delivery ka dard kaise kam karein",
+   "anaesthesia doctor",
+   "surgery myths hindi",
+   "health hindi",
+   "OT kisse",
+   "surgerysaathi",
+   "shorts"
+  ]
+ }
+}
