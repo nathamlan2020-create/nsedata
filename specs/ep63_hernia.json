@@ -1,0 +1,63 @@
+{
+ "slug": "ep63_hernia",
+ "num": 63,
+ "layout": "ot",
+ "patient": "uncle",
+ "topic": "Hernia operation ke baad kya karein",
+ "category": "surgery",
+ "intro": ["HERNIA KE BAAD", "SIRF BISTAR?", "Uncle ka sawaal: kitna aaram karein?"],
+ "q_vo": [["डॉक्टर मैडम...", 0.22], ["हर्निया ऑपरेशन के बाद,", 0.06], ["महीने भर बिस्तर पर रहूँ?", 0.1]],
+ "a_vo": [["अंकल,", 0.08], ["बिस्तर नहीं,", 0.06], ["हल्का चलना ही सही है!", 0.1]],
+ "f_vo": [
+  ["सच क्या है?", 0.3],
+  ["जल्दी उठिए, धीरे-धीरे चलिए।", 0.2],
+  ["भारी सामान,", 0.06],
+  ["चार से छह हफ़्ते नहीं उठाना।", 0.2],
+  ["फाइबर वाला खाना, ख़ूब पानी,", 0.06],
+  ["ताकि कब्ज़ न हो।", 0.2],
+  ["बुखार, या घाव लाल-सूजा हो,", 0.06],
+  ["तुरंत डॉक्टर को दिखाइए।", 0.2],
+  ["बाकी, अपने डॉक्टर से पूछिए।", 0.1]
+ ],
+ "bullet_starts": [1, 2, 4, 6],
+ "switch_bullet": 2,
+ "q_bubble": ["Hernia operation ke", "baad mahina bhar", "bistar par rahun?"],
+ "a_bubble": ["Uncle, bistar nahi,", "halka chalna hi", "sahi hai!"],
+ "bullets": [
+  "Jaldi uthiye, dheere chaliye",
+  "4-6 hafte bhaari saamaan nahi",
+  "Fibre wala khaana, khoob paani",
+  "Bukhaar/ghav laal: turant doctor"
+ ],
+ "cap": {
+  "q": "Uncle: \"Doctor Madam, hernia operation ke baad, mahine bhar bistar par rahun?\"",
+  "a": "Dr Saathi: \"Uncle, bistar nahi, halka chalna hi sahi hai!\"",
+  "f": "Jaldi uthiye, dheere-dheere chaliye. Bhaari saamaan, chaar se chhah hafte nahi uthaana.",
+  "f2": "Fibre wala khaana, khoob paani, taaki kabz na ho. Bukhaar, ya ghav laal-sooja ho, turant doctor ko dikhaiye."
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Hernia operation ke baad mahina bhar bistar par aaram? 🚶 | Dr Saathi ke OT Kisse #63 #shorts",
+  "description": "Uncle ne poocha: \"Hernia operation ke baad, mahine bhar bistar par rahun?\" 🛏️\nDr Saathi ne kaha: Uncle, bistar nahi, halka chalna hi sahi hai! 💚\n\nSach kya hai?\n✅ Operation ke baad jaldi uthiye aur dheere-dheere chaliye — activity aaram se badhaiye\n✅ Bhaari saamaan uthana ya zor ka kaam kam se kam 4–6 hafte nahi\n✅ Fibre wala khaana aur khoob paani — taaki kabz na ho\n✅ Bukhaar, ya ghav laal, sooja, garam ho ya mawaad aaye — turant doctor ko dikhaiye\nKaam par kab lautein, gaadi kab chalayein — apne doctor se poochhiye.\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #HerniaSurgery #HealthHindi #Shorts",
+  "tags": [
+   "hernia operation ke baad kya karein",
+   "hernia surgery recovery",
+   "hernia operation ke baad aaram",
+   "hernia operation ke baad kitne din aaram",
+   "hernia ke baad wazan uthana",
+   "inguinal hernia repair recovery",
+   "hernia surgery ke baad khana",
+   "hernia operation ke baad chalna",
+   "operation ke baad kabz",
+   "hernia surgery hindi",
+   "surgery ke baad dekhbhaal",
+   "anaesthesia doctor",
+   "surgery myths hindi",
+   "health hindi",
+   "OT kisse",
+   "surgerysaathi",
+   "shorts"
+  ]
+ }
+}
