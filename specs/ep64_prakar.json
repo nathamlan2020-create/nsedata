@@ -1,0 +1,133 @@
+{
+ "slug": "ep64_prakar",
+ "num": 64,
+ "layout": "ot",
+ "patient": "dadi",
+ "topic": "Local, spinal, general anaesthesia mein fark",
+ "category": "intra",
+ "intro": [
+  "ANAESTHESIA",
+  "SIRF BEHOSHI?",
+  "Dadi ka sawaal: local, spinal, GA?"
+ ],
+ "q_vo": [
+  [
+   "डॉक्टर मैडम...",
+   0.22
+  ],
+  [
+   "एनेस्थीसिया मतलब,",
+   0.06
+  ],
+  [
+   "बस बेहोश करना?",
+   0.1
+  ]
+ ],
+ "a_vo": [
+  [
+   "दादी,",
+   0.08
+  ],
+  [
+   "कई तरह का होता है,",
+   0.06
+  ],
+  [
+   "सबमें दर्द नहीं होता!",
+   0.1
+  ]
+ ],
+ "f_vo": [
+  [
+   "सच क्या है?",
+   0.3
+  ],
+  [
+   "लोकल में, सिर्फ़ छोटा हिस्सा सुन्न,",
+   0.06
+  ],
+  [
+   "आप जागते रहते हैं।",
+   0.2
+  ],
+  [
+   "स्पाइनल में, कमर में इंजेक्शन,",
+   0.06
+  ],
+  [
+   "नीचे का शरीर सुन्न।",
+   0.2
+  ],
+  [
+   "जनरल में, गहरी नींद,",
+   0.06
+  ],
+  [
+   "कुछ महसूस नहीं होता।",
+   0.2
+  ],
+  [
+   "कौन-सा सही है?",
+   0.06
+  ],
+  [
+   "डॉक्टर आपसे बात करके बताएँगे।",
+   0.1
+  ]
+ ],
+ "bullet_starts": [
+  1,
+  3,
+  5,
+  7
+ ],
+ "switch_bullet": 2,
+ "q_bubble": [
+  "Anaesthesia matlab",
+  "bas behosh",
+  "karna?"
+ ],
+ "a_bubble": [
+  "Dadi, kai tarah ka",
+  "hota hai, sabmein",
+  "dard nahi hota!"
+ ],
+ "bullets": [
+  "Local: sirf chhota hissa sunn",
+  "Spinal: kamar ke neeche sunn",
+  "General: gehri neend, dard nahi",
+  "Kaunsa sahi? Doctor batayenge"
+ ],
+ "cap": {
+  "q": "Dadi: \"Doctor Madam, anaesthesia matlab, bas behosh karna?\"",
+  "a": "Dr Saathi: \"Dadi, kai tarah ka hota hai, sabmein dard nahi hota!\"",
+  "f": "Local mein, sirf chhota hissa sunn, aap jaagte rehte hain. Spinal mein, kamar mein injection, neeche ka shareer sunn.",
+  "f2": "General mein, gehri neend, kuch mehsoos nahi hota. Kaunsa sahi hai? Doctor aapse baat karke batayenge."
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Anaesthesia = sirf behoshi? Local, spinal, GA 💉 | Dr Saathi ke OT Kisse #64 #shorts",
+  "description": "Dadi ne poocha: \"Anaesthesia matlab, bas behosh karna?\" 😟\nDr Saathi ne kaha: Dadi, anaesthesia kai tarah ka hota hai, sabmein dard nahi hota! 💚\n\nSach kya hai?\n✅ Local anaesthesia: sirf operation wala chhota hissa sunn hota hai, aap jaage rehte hain\n✅ Spinal: kamar ke neeche hisse mein injection, neeche ka shareer sunn — aap jaage reh sakte hain\n✅ General anaesthesia: dawa se gehri, controlled neend — kuch mehsoos nahi hota, anaesthesia team poore samay saath rehti hai\n✅ Aapke liye kaunsa sahi hai — operation aur sehat dekh kar anaesthesia doctor aapse baat karke tay karte hain\nApne sawaal operation se pehle apne doctor se poochhiye.\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #Anaesthesia #HealthHindi #Shorts",
+  "tags": [
+   "local spinal general anaesthesia difference",
+   "anaesthesia ke prakar",
+   "anaesthesia kitne tarah ka hota hai",
+   "spinal anaesthesia kya hai",
+   "general anaesthesia kya hai",
+   "local anaesthesia kya hai",
+   "behoshi ka injection",
+   "kamar mein injection operation",
+   "types of anaesthesia hindi",
+   "anaesthesia hindi",
+   "operation mein behosh",
+   "anaesthesia doctor",
+   "surgery myths hindi",
+   "health hindi",
+   "OT kisse",
+   "surgerysaathi",
+   "shorts"
+  ]
+ }
+}

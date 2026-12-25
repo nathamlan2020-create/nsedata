@@ -62,3 +62,4 @@
 2026-12-22 | 61 | Saal ke aakhir mein operation mat karo? | ep61_saalant + ep61_saalant_bn
 2026-12-23 | 62 | Normal delivery mein epidural kya hai | ep62_epidural + ep62_epidural_bn
 2026-12-24 | 63 | Hernia operation ke baad kya karein | ep63_hernia + ep63_hernia_bn
+2026-12-25 | 64 | Local, spinal, general anaesthesia mein fark | ep64_prakar + ep64_prakar_bn
