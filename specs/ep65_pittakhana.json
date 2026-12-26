@@ -1,0 +1,132 @@
+{
+ "slug": "ep65_pittakhana",
+ "num": 65,
+ "layout": "ot",
+ "patient": "uncle",
+ "topic": "Gallbladder (pitte ki pathri) operation ke baad khaana",
+ "category": "surgery",
+ "intro": [
+  "GALLBLADDER OP",
+  "GHEE-TEL BAND?",
+  "Uncle: operation ke baad kya khaayein?"
+ ],
+ "q_vo": [
+  [
+   "डॉक्टर मैडम...",
+   0.22
+  ],
+  [
+   "पित्त की थैली निकल गई,",
+   0.06
+  ],
+  [
+   "अब घी-तेल बंद?",
+   0.1
+  ]
+ ],
+ "a_vo": [
+  [
+   "अंकल,",
+   0.08
+  ],
+  [
+   "कोई खास डाइट नहीं,",
+   0.06
+  ],
+  [
+   "बस थोड़ा ध्यान!",
+   0.1
+  ]
+ ],
+ "f_vo": [
+  [
+   "सच क्या है?",
+   0.3
+  ],
+  [
+   "ज़्यादातर लोग, सामान्य खाना खाते हैं।",
+   0.2
+  ],
+  [
+   "शुरू के दिनों में,",
+   0.06
+  ],
+  [
+   "थोड़ा-थोड़ा, कई बार खाइए।",
+   0.2
+  ],
+  [
+   "कम से कम एक हफ़्ता,",
+   0.06
+  ],
+  [
+   "तला-भुना कम रखिए।",
+   0.2
+  ],
+  [
+   "गैस या दस्त हो सकते हैं,",
+   0.06
+  ],
+  [
+   "अक्सर धीरे-धीरे ठीक होते हैं।",
+   0.2
+  ],
+  [
+   "न रुकें, तो डॉक्टर को दिखाइए।",
+   0.1
+  ]
+ ],
+ "bullet_starts": [
+  1,
+  2,
+  4,
+  6
+ ],
+ "switch_bullet": 2,
+ "q_bubble": [
+  "Pitt ki thaili nikal",
+  "gayi, ab ghee-tel",
+  "band?"
+ ],
+ "a_bubble": [
+  "Uncle, koi khaas",
+  "diet nahi, bas",
+  "thoda dhyan!"
+ ],
+ "bullets": [
+  "Khaas diet nahi, normal khaana",
+  "Shuru mein thoda-thoda, kai baar",
+  "1 hafta tala-bhuna kam",
+  "Gas/dast? Aksar dheere theek"
+ ],
+ "cap": {
+  "q": "Uncle: \"Doctor Madam, pitt ki thaili nikal gayi, ab ghee-tel band?\"",
+  "a": "Dr Saathi: \"Uncle, koi khaas diet nahi, bas thoda dhyan!\"",
+  "f": "Zyaadatar log samaanya khaana khaate hain. Shuru ke dinon mein thoda-thoda, kai baar khaiye.",
+  "f2": "Kam se kam ek hafta tala-bhuna kam. Gas ya dast aksar dheere-dheere theek. Na rukein, toh doctor ko dikhaiye."
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Gallbladder operation ke baad ghee-tel band? 🍛 | Dr Saathi ke OT Kisse #65 #shorts",
+  "description": "Uncle ne poocha: \"Pitt ki thaili nikal gayi, ab ghee-tel band?\" 😟\nDr Saathi ne kaha: Uncle, koi khaas diet nahi, bas thoda dhyan! 💚\n\nSach kya hai?\n✅ Gallbladder nikalne ke baad zyaadatar log normal, healthy khaana kha sakte hain — koi special diet zaroori nahi\n✅ Shuru ke dinon mein thoda-thoda, kai baar khaana aasaan rehta hai\n✅ Kam se kam ek hafta tala-bhuna, bahut tel-ghee wala khaana kam rakhiye\n✅ Gas ya dast ho sakte hain, aksar dheere-dheere theek ho jaate hain — na rukein ya badhein toh doctor ko dikhaiye\nApne khaane ke baare mein apne doctor ki salah maaniye.\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #Gallbladder #HealthHindi #Shorts",
+  "tags": [
+   "gallbladder operation ke baad khana",
+   "pitte ki pathri operation ke baad diet",
+   "gallbladder removal diet hindi",
+   "cholecystectomy diet",
+   "pitt ki thaili operation",
+   "gallbladder surgery recovery",
+   "operation ke baad kya khaye",
+   "diet after gallbladder removal",
+   "pathri operation ke baad",
+   "gallbladder ke baad dast",
+   "laparoscopic cholecystectomy hindi",
+   "surgery myths hindi",
+   "health hindi",
+   "OT kisse",
+   "surgerysaathi",
+   "shorts"
+  ]
+ }
+}
