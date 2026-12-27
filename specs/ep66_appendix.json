@@ -1,0 +1,136 @@
+{
+ "slug": "ep66_appendix",
+ "num": 66,
+ "layout": "ot",
+ "patient": "dadi",
+ "topic": "Appendix operation: jaldi kyun zaroori",
+ "category": "surgery",
+ "intro": [
+  "APPENDIX DARD",
+  "BAAD MEIN OP?",
+  "Dadi: itni jaldi operation kyun?"
+ ],
+ "q_vo": [
+  [
+   "डॉक्टर मैडम...",
+   0.22
+  ],
+  [
+   "पेट में दर्द है,",
+   0.06
+  ],
+  [
+   "ऑपरेशन बाद में करा लें?",
+   0.1
+  ]
+ ],
+ "a_vo": [
+  [
+   "दादी,",
+   0.08
+  ],
+  [
+   "अपेंडिक्स में,",
+   0.06
+  ],
+  [
+   "देर मत कीजिए!",
+   0.1
+  ]
+ ],
+ "f_vo": [
+  [
+   "सच क्या है?",
+   0.3
+  ],
+  [
+   "दर्द अक्सर नाभि के पास,",
+   0.06
+  ],
+  [
+   "फिर नीचे दाईं ओर जाता है।",
+   0.2
+  ],
+  [
+   "समय पर इलाज न हो,",
+   0.06
+  ],
+  [
+   "तो अपेंडिक्स फट सकता है।",
+   0.2
+  ],
+  [
+   "दूरबीन ऑपरेशन के बाद,",
+   0.06
+  ],
+  [
+   "कई लोग अगले दिन घर जाते हैं।",
+   0.2
+  ],
+  [
+   "अपेंडिक्स के बिना भी,",
+   0.06
+  ],
+  [
+   "शरीर ठीक चलता है।",
+   0.2
+  ],
+  [
+   "तेज़ पेट दर्द हो, तो तुरंत डॉक्टर को दिखाइए।",
+   0.1
+  ]
+ ],
+ "bullet_starts": [
+  1,
+  3,
+  5,
+  7
+ ],
+ "switch_bullet": 2,
+ "q_bubble": [
+  "Pet mein dard hai,",
+  "operation baad mein",
+  "kara lein?"
+ ],
+ "a_bubble": [
+  "Dadi, appendix",
+  "mein der mat",
+  "kijiye!"
+ ],
+ "bullets": [
+  "Dard naabhi se neeche daayein",
+  "Der hui toh appendix phat sakta",
+  "Doorbeen op: kai log agle din ghar",
+  "Appendix ke bina bhi sab theek"
+ ],
+ "cap": {
+  "q": "Dadi: \"Doctor Madam, pet mein dard hai, operation baad mein kara lein?\"",
+  "a": "Dr Saathi: \"Dadi, appendix mein der mat kijiye!\"",
+  "f": "Dard aksar naabhi ke paas, phir neeche daayin or jaata hai. Samay par ilaaj na ho, toh appendix phat sakta hai.",
+  "f2": "Doorbeen op ke baad kai log agle din ghar jaate hain. Appendix ke bina bhi shareer theek. Tez dard? Turant doctor!"
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Appendix ka dard: operation baad mein kara lein? 🚑 | Dr Saathi ke OT Kisse #66 #shorts",
+  "description": "Dadi ne poocha: \"Pet mein dard hai, operation baad mein kara lein?\" 😟\nDr Saathi ne kaha: Dadi, appendix mein der mat kijiye! 💚\n\nSach kya hai?\n✅ Appendicitis ka dard aksar naabhi ke paas shuru hota hai, phir kuch ghanton mein pet ke neeche daayin taraf chala jaata hai\n✅ Samay par ilaaj na ho, toh appendix phat sakta hai — isliye jaldi ilaaj zaroori hai\n✅ Doorbeen (keyhole) operation ke baad kai log agle hi din ghar ja sakte hain; zyaadatar log 1–2 hafte mein theek ho jaate hain\n✅ Appendix ke bina bhi shareer bilkul theek chalta hai — ise nikaalna nuksaandeh nahi\nTez ya badhta pet dard ho, toh ghar par intezaar mat kijiye — turant doctor ko dikhaiye.\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #Appendix #HealthHindi #Shorts",
+  "tags": [
+   "appendix operation",
+   "appendix ka dard",
+   "appendix operation jaldi kyun",
+   "appendicitis hindi",
+   "appendix symptoms hindi",
+   "appendix phat jaye toh",
+   "laparoscopic appendectomy hindi",
+   "doorbeen se appendix operation",
+   "appendix surgery recovery",
+   "pet ke daayin taraf dard",
+   "appendix ke bina jeevan",
+   "surgery myths hindi",
+   "health hindi",
+   "OT kisse",
+   "surgerysaathi",
+   "shorts"
+  ]
+ }
+}
