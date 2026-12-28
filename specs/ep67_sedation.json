@@ -1,0 +1,135 @@
+{
+ "slug": "ep67_sedation",
+ "num": 67,
+ "layout": "ot",
+ "patient": "uncle",
+ "topic": "Sedation kya hai?",
+ "category": "intra",
+ "intro": [
+  "SEDATION MATLAB",
+  "POORI BEHOSHI?",
+  "Uncle: sedation mein kya hota hai?"
+ ],
+ "q_vo": [
+  [
+   "डॉक्टर मैडम...",
+   0.22
+  ],
+  [
+   "सिडेशन मतलब,",
+   0.06
+  ],
+  [
+   "पूरा बेहोश कर देंगे?",
+   0.1
+  ]
+ ],
+ "a_vo": [
+  [
+   "अंकल,",
+   0.08
+  ],
+  [
+   "सिडेशन में बस,",
+   0.06
+  ],
+  [
+   "आराम की नींद आती है!",
+   0.1
+  ]
+ ],
+ "f_vo": [
+  [
+   "सच क्या है?",
+   0.3
+  ],
+  [
+   "दवा से आराम और नींद आती है,",
+   0.06
+  ],
+  [
+   "बुलाने पर जवाब दे सकते हैं।",
+   0.2
+  ],
+  [
+   "सांस आप ख़ुद लेते हैं,",
+   0.06
+  ],
+  [
+   "आम तौर पर मशीन नहीं लगती।",
+   0.2
+  ],
+  [
+   "कई लोगों को प्रोसीजर,",
+   0.06
+  ],
+  [
+   "थोड़ा कम याद रहता है।",
+   0.2
+  ],
+  [
+   "चौबीस घंटे गाड़ी मत चलाइए,",
+   0.06
+  ],
+  [
+   "कोई बड़ा साथ रहे।",
+   0.2
+  ],
+  [
+   "बाकी अपने डॉक्टर से पूछिए।",
+   0.1
+  ]
+ ],
+ "bullet_starts": [
+  1,
+  3,
+  5,
+  7
+ ],
+ "switch_bullet": 2,
+ "q_bubble": [
+  "Sedation matlab",
+  "poora behosh",
+  "kar denge?"
+ ],
+ "a_bubble": [
+  "Uncle, sedation mein",
+  "bas aaraam ki",
+  "neend aati hai!"
+ ],
+ "bullets": [
+  "Aaraam ki neend, jawaab de sakte",
+  "Saans aap khud lete hain",
+  "Procedure kam yaad reh sakta",
+  "24 ghante gaadi nahi, saath rahe"
+ ],
+ "cap": {
+  "q": "Uncle: \"Doctor Madam, sedation matlab poora behosh kar denge?\"",
+  "a": "Dr Saathi: \"Uncle, sedation mein bas aaraam ki neend aati hai!\"",
+  "f": "Dawa se aaraam aur neend aati hai, bulaane par jawaab de sakte hain. Saans khud lete hain, aam taur par machine nahi.",
+  "f2": "Kai logon ko procedure kam yaad rehta hai. 24 ghante gaadi mat chalaiye, koi bada saath rahe. Baaki doctor se poochhiye!"
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Sedation matlab poori behoshi? 😴 | Dr Saathi ke OT Kisse #67 #shorts",
+  "description": "Uncle ne poocha: \"Sedation matlab poora behosh kar denge?\" 😟\nDr Saathi ne kaha: Uncle, sedation mein bas aaraam ki neend aati hai! 💚\n\nSach kya hai?\n✅ Sedation mein dawa (aksar nas mein, cannula se) aaraam aur neend laati hai — bulaane par aap jawaab de sakte hain\n✅ Halki/moderate sedation mein saans aap khud lete hain; aam taur par saans ki machine nahi lagti\n✅ Kai logon ko procedure ka samay thoda kam yaad rehta hai — yeh normal hai\n✅ Sedation ke baad 24 ghante gaadi mat chalaiye, koi zimmedaar bada aadmi ghar le jaaye aur saath rahe\nKitni sedation aur kab tak khaali pet — apne doctor se poochhiye.\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #Sedation #HealthHindi #Shorts",
+  "tags": [
+   "sedation kya hai",
+   "sedation in hindi",
+   "sedation aur anaesthesia mein fark",
+   "conscious sedation hindi",
+   "endoscopy sedation",
+   "sedation ke baad kya karein",
+   "sedation ke baad gaadi",
+   "behoshi ki dawa",
+   "anaesthesia myths hindi",
+   "procedure sedation",
+   "OT kisse",
+   "surgerysaathi",
+   "health hindi",
+   "anaesthesia hindi",
+   "shorts"
+  ]
+ }
+}

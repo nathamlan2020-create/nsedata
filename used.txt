@@ -65,3 +65,4 @@
 2026-12-25 | 64 | Local, spinal, general anaesthesia mein fark | ep64_prakar + ep64_prakar_bn
 2026-12-26 | 65 | Gallbladder (pitte ki pathri) operation ke baad khaana | ep65_pittakhana + ep65_pittakhana_bn
 2026-12-27 | 66 | Appendix operation: jaldi kyun zaroori | ep66_appendix + ep66_appendix_bn
+2026-12-28 | 67 | Sedation kya hai? | ep67_sedation + ep67_sedation_bn
