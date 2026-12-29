@@ -1,0 +1,135 @@
+{
+ "slug": "ep68_bawaseer",
+ "num": 68,
+ "layout": "ot",
+ "patient": "uncle",
+ "topic": "Bawaseer (piles) operation ke baad dard",
+ "category": "surgery",
+ "intro": [
+  "PILES OPERATION",
+  "= DARD HI DARD?",
+  "Uncle: operation ke baad dard kab tak?"
+ ],
+ "q_vo": [
+  [
+   "डॉक्टर मैडम...",
+   0.22
+  ],
+  [
+   "बवासीर के ऑपरेशन के बाद,",
+   0.06
+  ],
+  [
+   "दर्द कभी जाएगा?",
+   0.1
+  ]
+ ],
+ "a_vo": [
+  [
+   "अंकल,",
+   0.08
+  ],
+  [
+   "दर्द होता है,",
+   0.06
+  ],
+  [
+   "पर धीरे-धीरे जाता है!",
+   0.1
+  ]
+ ],
+ "f_vo": [
+  [
+   "सच क्या है?",
+   0.3
+  ],
+  [
+   "शुरू में दर्द होता है,",
+   0.06
+  ],
+  [
+   "जो धीरे-धीरे कम होता है।",
+   0.2
+  ],
+  [
+   "खूब पानी और फाइबर लीजिए,",
+   0.06
+  ],
+  [
+   "पॉटी में ज़ोर मत लगाइए।",
+   0.2
+  ],
+  [
+   "गुनगुने पानी में बैठने से,",
+   0.06
+  ],
+  [
+   "आराम मिलता है।",
+   0.2
+  ],
+  [
+   "थोड़ा खून आना नॉर्मल है,",
+   0.06
+  ],
+  [
+   "ज़्यादा खून या बुखार हो,",
+   0.06
+  ],
+  [
+   "तो तुरंत डॉक्टर को दिखाइए।",
+   0.1
+  ]
+ ],
+ "bullet_starts": [
+  1,
+  3,
+  5,
+  7
+ ],
+ "switch_bullet": 2,
+ "q_bubble": [
+  "Piles operation ke",
+  "baad dard kabhi",
+  "jaayega?"
+ ],
+ "a_bubble": [
+  "Uncle, dard hota hai,",
+  "par dheere-dheere",
+  "jaata hai!"
+ ],
+ "bullets": [
+  "Dard dheere-dheere kam hota hai",
+  "Paani, fibre lijiye, zor nahi",
+  "Gunguna paani: baithne se aaraam",
+  "Zyada khoon/bukhaar: turant doctor"
+ ],
+ "cap": {
+  "q": "Uncle: \"Doctor Madam, bawaseer ke operation ke baad dard kabhi jaayega?\"",
+  "a": "Dr Saathi: \"Uncle, dard hota hai, par dheere-dheere jaata hai!\"",
+  "f": "Shuru mein dard hota hai, jo dheere-dheere kam hota hai. Khoob paani aur fibre lijiye, potty mein zor mat lagaiye.",
+  "f2": "Gungune paani mein baithne se aaraam milta hai. Thoda khoon normal; zyada khoon ya bukhaar ho to turant doctor!"
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Piles operation ke baad dard kab tak? 🩹 | Dr Saathi ke OT Kisse #68 #shorts",
+  "description": "Uncle ne poocha: \"Bawaseer ke operation ke baad dard kabhi jaayega?\" 😟\nDr Saathi ne kaha: Uncle, dard hota hai, par dheere-dheere jaata hai! 💚\n\nSach kya hai?\n✅ Operation ke baad shuru mein dard hona normal hai — yeh dheere-dheere kam hota hai, aksar kuch hafton mein poora aaraam\n✅ Khoob paani aur fibre lijiye taaki potty naram rahe; potty mein zor mat lagaiye\n✅ Gungune (halke garam) paani mein baithne se aaraam milta hai\n✅ Thoda khoon aana normal hai — zyada khoon, bukhaar, ya peshaab na ho paaye to turant doctor ko dikhaiye\nDard ki dawa aur potty naram karne ki dawa — apne doctor ki batayi timing par hi lijiye.\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #Piles #HealthHindi #Shorts",
+  "tags": [
+   "piles operation ke baad dard",
+   "bawaseer operation",
+   "piles surgery recovery hindi",
+   "haemorrhoidectomy hindi",
+   "piles operation ke baad kya khaye",
+   "bawaseer ka ilaaj",
+   "piles surgery ke baad khoon",
+   "sitz bath hindi",
+   "piles operation aftercare",
+   "OT kisse",
+   "surgerysaathi",
+   "health hindi",
+   "surgery tips hindi",
+   "anaesthesia hindi",
+   "shorts"
+  ]
+ }
+}

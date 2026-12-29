@@ -66,3 +66,4 @@
 2026-12-26 | 65 | Gallbladder (pitte ki pathri) operation ke baad khaana | ep65_pittakhana + ep65_pittakhana_bn
 2026-12-27 | 66 | Appendix operation: jaldi kyun zaroori | ep66_appendix + ep66_appendix_bn
 2026-12-28 | 67 | Sedation kya hai? | ep67_sedation + ep67_sedation_bn
+2026-12-29 | 68 | Bawaseer (piles) operation ke baad dard | ep68_bawaseer + ep68_bawaseer_bn
