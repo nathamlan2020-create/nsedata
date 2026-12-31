@@ -1,0 +1,131 @@
+{
+ "slug": "ep70_icu",
+ "num": 70,
+ "layout": "ot",
+ "patient": "uncle",
+ "topic": "ICU mein kyun rakhte hain?",
+ "category": "post",
+ "intro": [
+  "ICU MEIN RAKHA",
+  "= BAHUT SERIOUS?",
+  "Uncle: ICU mein kyun rakhte hain?"
+ ],
+ "q_vo": [
+  [
+   "डॉक्टर मैडम...",
+   0.22
+  ],
+  [
+   "ऑपरेशन के बाद आईसीयू?",
+   0.06
+  ],
+  [
+   "क्या मैं बहुत सीरियस हूँ?",
+   0.1
+  ]
+ ],
+ "a_vo": [
+  [
+   "नहीं अंकल!",
+   0.12
+  ],
+  [
+   "आईसीयू मतलब,",
+   0.06
+  ],
+  [
+   "ज़्यादा ध्यान, ज़्यादा देखभाल!",
+   0.1
+  ]
+ ],
+ "f_vo": [
+  [
+   "सच क्या है?",
+   0.3
+  ],
+  [
+   "बड़े ऑपरेशन के बाद,",
+   0.06
+  ],
+  [
+   "आईसीयू अक्सर प्लान का हिस्सा है।",
+   0.2
+  ],
+  [
+   "वहाँ एक नर्स,",
+   0.06
+  ],
+  [
+   "एक या दो मरीज़ों पर।",
+   0.2
+  ],
+  [
+   "मशीनों की बीप नॉर्मल है,",
+   0.06
+  ],
+  [
+   "ये नज़र रखने में मदद करती हैं।",
+   0.2
+  ],
+  [
+   "बेहतर होते ही,",
+   0.06
+  ],
+  [
+   "वार्ड में शिफ्ट कर देते हैं।",
+   0.1
+  ]
+ ],
+ "bullet_starts": [
+  1,
+  3,
+  5,
+  7
+ ],
+ "switch_bullet": 2,
+ "q_bubble": [
+  "Operation ke baad ICU?",
+  "Kya main bahut",
+  "serious hoon?"
+ ],
+ "a_bubble": [
+  "Nahi Uncle! ICU",
+  "matlab zyada dhyaan,",
+  "zyada care!"
+ ],
+ "bullets": [
+  "Bada operation: ICU aksar plan",
+  "1 nurse : 1 ya 2 patient",
+  "Machine ki beep normal hai",
+  "Behtar hote hi ward mein shift"
+ ],
+ "cap": {
+  "q": "Uncle: \"Doctor Madam, operation ke baad ICU? Kya main bahut serious hoon?\"",
+  "a": "Dr Saathi: \"Nahi Uncle! ICU matlab zyada dhyaan, zyada care!\"",
+  "f": "Bade operation ke baad ICU aksar plan ka hissa hai. Wahan ek nurse, ek ya do mareezon par.",
+  "f2": "Machinon ki beep normal hai, ye nazar rakhne mein madad karti hain. Behtar hote hi ward mein shift kar dete hain."
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Operation ke baad ICU kyun? Kya bahut serious hai? 🏥 | Dr Saathi ke OT Kisse #70 #shorts",
+  "description": "Uncle ne poocha: \"Operation ke baad ICU? Kya main bahut serious hoon?\" 😟\nDr Saathi ne kaha: Nahi Uncle! ICU matlab zyada dhyaan, zyada care! 💚\n\nSach kya hai?\n✅ Kai bade operations ke baad ICU/HDU mein rakhna pehle se plan ka hissa hota hai — taaki shuru ke ghanton mein lagataar nazar rahe\n✅ ICU mein aam taur par 1 nurse sirf 1 ya 2 patients ko dekhti hai\n✅ Taar, monitor aur machinon ki beep normal hai — ye staff ko har pal nazar rakhne mein madad karti hain\n✅ Halat behtar hote hi monitoring dheere-dheere kam karke general ward mein shift kar dete hain\nFamily ki jaani-pehchaani awaaz sunna bhi madad kar sakta hai — visiting ke niyam apne hospital se poochhiye.\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #ICU #HealthHindi #Shorts",
+  "tags": [
+   "ICU kyun rakhte hain",
+   "operation ke baad ICU",
+   "ICU kya hai hindi",
+   "ICU mein kya hota hai",
+   "ICU after surgery",
+   "HDU kya hai",
+   "ICU nurse patient",
+   "surgery ke baad recovery",
+   "ICU se darr",
+   "OT kisse",
+   "surgerysaathi",
+   "health hindi",
+   "surgery tips hindi",
+   "anaesthesia hindi",
+   "shorts"
+  ]
+ }
+}
