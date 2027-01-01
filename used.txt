@@ -69,3 +69,4 @@
 2026-12-29 | 68 | Bawaseer (piles) operation ke baad dard | ep68_bawaseer + ep68_bawaseer_bn
 2026-12-30 | 69 | Ghutne ke operation (knee replacement) ki taiyaari | ep69_ghutna + ep69_ghutna_bn
 2026-12-31 | 70 | ICU mein kyun rakhte hain? | ep70_icu + ep70_icu_bn
+2027-01-01 | 71 | Cataract operation se pehle | ep71_motiya + ep71_motiya_bn

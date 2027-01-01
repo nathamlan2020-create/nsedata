@@ -1,0 +1,40 @@
+{
+ "slug": "ep71_motiya",
+ "num": 71,
+ "layout": "ot",
+ "patient": "dadi",
+ "topic": "Cataract operation se pehle",
+ "category": "surgery",
+ "intro": ["MOTIYABIND OP", "= BEHOSH HONA?", "Dadi: cataract se pehle kya jaanein?"],
+ "q_vo": [["डॉक्टर मैडम...", 0.22], ["मोतियाबिंद के ऑपरेशन में,", 0.06], ["क्या मुझे बेहोश करेंगे?", 0.1]],
+ "a_vo": [["नहीं दादी!", 0.12], ["अक्सर बस आँख सुन्न होती है,", 0.06], ["आप जागती रहेंगी!", 0.1]],
+ "f_vo": [
+  ["सच क्या है?", 0.3],
+  ["ड्रॉप या इंजेक्शन से आँख सुन्न,", 0.06],
+  ["दर्द नहीं होता।", 0.2],
+  ["ऑपरेशन अक्सर,", 0.06],
+  ["बीस से पैंतालीस मिनट का।", 0.2],
+  ["उसी दिन घर जा सकती हैं,", 0.06],
+  ["किसी को साथ लाइए।", 0.2],
+  ["दोनों आँखों में हो तो,", 0.06],
+  ["अक्सर अलग-अलग दिन।", 0.1]
+ ],
+ "bullet_starts": [1, 3, 5, 7],
+ "switch_bullet": 2,
+ "q_bubble": ["Motiyabind operation", "mein kya mujhe", "behosh karenge?"],
+ "a_bubble": ["Nahi Dadi! Aksar bas", "aankh sunn hoti hai,", "aap jaagti rahengi!"],
+ "bullets": ["Drop/injection: aankh sunn", "Op aksar 20-45 minute", "Usi din ghar, saath laiye", "Dono aankh: alag-alag din"],
+ "cap": {
+  "q": "Dadi: \"Doctor Madam, motiyabind ke operation mein kya mujhe behosh karenge?\"",
+  "a": "Dr Saathi: \"Nahi Dadi! Aksar bas aankh sunn hoti hai, aap jaagti rahengi!\"",
+  "f": "Drop ya injection se aankh sunn, dard nahi hota. Operation aksar 20 se 45 minute ka.",
+  "f2": "Usi din ghar ja sakti hain, kisi ko saath laiye. Dono aankhon mein ho to aksar alag-alag din."
+ },
+ "tiles": [],
+ "stage": {},
+ "youtube": {
+  "title": "Motiyabind operation mein behosh karte hain? 👁️ | Dr Saathi ke OT Kisse #71 #shorts",
+  "description": "Dadi ne poocha: \"Motiyabind ke operation mein kya mujhe behosh karenge?\" 😟\nDr Saathi ne kaha: Nahi Dadi! Aksar bas aankh sunn hoti hai, aap jaagti rahengi! 💚\n\nSach kya hai?\n✅ Cataract operation aksar local anaesthesia mein hota hai — eye drops ya injection se aankh sunn, aap jaage rehte hain aur dard nahi hota\n✅ Operation aam taur par 20 se 45 minute ka hota hai\n✅ Aksar usi din ghar ja sakte hain — khud gaadi mat chalaiye, kisi ko saath laiye\n✅ Dono aankhon mein motiyabind ho to aksar alag-alag din operation hota hai\nKhaana-peena aur roz ki dawaiyon ke baare mein apne doctor ki batayi timing maaniye — khud se koi dawa band mat kijiye.\n\nDarr nahi, taiyaari!\nFollow @surgerysathi for more OT Kisse\n\n⚠️ AI character. This video is only for general information. Ask your own doctor about your treatment.\n\n#SurgerySaathi #OTKisse #Cataract #HealthHindi #Shorts",
+  "tags": ["motiyabind operation", "cataract operation hindi", "cataract surgery", "motiyabind operation se pehle", "cataract mein behosh", "cataract local anaesthesia", "motiyabind kitni der", "cataract surgery same day", "aankh ka operation", "cataract before surgery tips", "OT kisse", "surgerysaathi", "health hindi", "surgery tips hindi", "anaesthesia hindi", "shorts"]
+ }
+}
